@@ -90,3 +90,87 @@ For every source, future reviewers should record:
 
 ## Bibliographic integrity
 This register contains selected references checked against their public landing pages. It does not claim that every source has been read in full or independently peer-reviewed by CIVILIZATION 10,000. No institutional relationship with the listed publishers or organizations is implied.
+
+
+## Supplementary sources checked — 29 December 2026
+
+The following official institutional pages were checked during the expanded research-landscape pass. These are institutional descriptions and policy sources, not substitutes for peer-reviewed primary literature.
+
+### D1 — Human Evolution
+
+**S12. Max Planck Institute for Evolutionary Anthropology.** Research Groups Overview.  
+Source: https://www.eva.mpg.de/research-groups/overview/  
+**Use:** Current group descriptions covering ancient DNA sequencing, ancient genomes, computational ancient genomics, hominin palaeogenomics, ancient environmental genomics and genome engineering.  
+**Caution:** Group descriptions establish stated research scope; verify individual project status and inspect publications before making substantive scientific claims.
+
+**S13. Max Planck Institute for Evolutionary Anthropology.** Department of Human Origins.  
+Source: https://www.eva.mpg.de/human-origins/index/  
+**Use:** Official description of integrating fossils, archaeology, imaging, anatomy, biomechanics and comparative primate research.  
+**Caution:** Institutional overview; not a systematic review.
+
+**S14. University of Cambridge, Department of Archaeology.** Human Evolutionary Studies.  
+Source: https://www.arch.cam.ac.uk/research/research-themes/human-evolutionary-studies  
+**Use:** Multidisciplinary scope spanning palaeontology, genomics, cognitive science, behavioural ecology and archaeology.  
+**Caution:** Verify current project and researcher status before attributing a specific active project.
+
+### D3 — Consciousness and Intelligence
+
+**S15. University of Sussex.** Sussex Centre for Consciousness Science — Research.  
+Sources: https://www.sussex.ac.uk/research/centres/sussex-centre-for-consciousness-science/research ; https://www.sussex.ac.uk/research/centres/sussex-centre-for-consciousness-science/research/theory  
+**Use:** Official descriptions of theoretical modelling, neural dynamics, information measures, predictive processing, neuroimaging, psychophysics and computational approaches.  
+**Caution:** Centre descriptions do not settle theoretical disputes about consciousness.
+
+**S16. University College London.** UCL Centre for Consciousness Research.  
+Sources: https://www.uccr.uk/ ; https://www.ucl.ac.uk/brain-sciences/pals/research/experimental-psychology/research/ucl-centre-consciousness-research/about-ucl-centre-consciousness-research  
+**Use:** Official description of interdisciplinary work connecting neurobiology, psychology, phenomenology and computational modelling.  
+**Caution:** Verify current institutional structure, programme status and publications before time-sensitive claims.
+
+### D4 — Space and Interstellar Civilization
+
+**S17. NASA Science.** Astrobiology at NASA.  
+Source: https://science.nasa.gov/astrobiology/at-nasa/  
+**Use:** Current programme scope covering prebiotic chemistry, origin and evolution of life, habitable environments, life detection and research supporting exploration.  
+**Caution:** Research into habitability or biosignatures does not establish the existence of extraterrestrial life.
+
+**S18. NASA.** Space Science and Astrobiology Division — Who We Are.  
+Source: https://www.nasa.gov/space-science-and-astrobiology-at-ames/who-we-are/  
+**Use:** Current division description spanning astrophysics, planetary systems and exobiology, including theoretical, observational, experimental and instrument-development work.  
+**Caution:** Do not infer capability for self-sustaining settlements or interstellar travel from this remit.
+
+### D5 — Civilization Architecture and Future Societies
+
+**S19. University of Oxford, Centre for the Study of Social Cohesion.** The World History Lab.  
+Source: https://www.cssc.ox.ac.uk/world-history-lab  
+**Use:** Quantitative long-run world-history research integrating anthropology, history, archaeology, digital humanities and data science, including the Seshat project.  
+**Caution:** Historical data and models depend on sampling, coding and uneven source survival.
+
+**S20. Seshat: Global History Databank.** How We Work.  
+Source: https://seshatdatabank.info/how-we-work  
+**Use:** Public description of historical sampling design and the construction of a comparative global historical dataset.  
+**Caution:** Sampling and coding choices must be examined before using derived comparisons.
+
+**S21. Complexity Science Hub.** Social Complexity & Collapse.  
+Source: https://csh.ac.at/research/research-topic/social-complexity-collapse/  
+**Use:** Research description combining historical data, quantitative analysis, cliodynamics and agent-based modelling to investigate social complexity and breakdown.  
+**Caution:** Historical patterns are not deterministic forecasts; inspect model assumptions and causal identification.
+
+### D6 — Biology, Technology and Human Enhancement
+
+**S22. Wellcome Sanger Institute.** Genomics and genome editing in the NHS.  
+Source: https://www.sanger.ac.uk/about/influencing-policy/genomics-and-genome-editing-nhs/  
+**Use:** Institutional discussion distinguishing genome editing as a laboratory research tool from applications with direct health, reproductive or ecosystem implications.  
+**Caution:** Policy commentary is not a substitute for current law or formal regulatory guidance.
+
+**S23. UK Research and Innovation / Medical Research Council.** Genome editing in human cells. Updated 1 December 2026.  
+Source: https://www.ukri.org/councils/mrc/guidance-for-applicants/policies-and-guidance-for-researchers/genome-editing-in-human-cells/  
+**Use:** Jurisdiction-specific distinction between laboratory research, somatic applications and heritable germline interventions.  
+**Caution:** UK rules must not be generalized as global law; verify the live guidance before operational use.
+
+**S24. National Academies of Sciences, Engineering, and Medicine.** Human Genome Editing: Science, Ethics, and Governance.  
+Sources: https://www.nationalacademies.org/read/24623 ; https://nap.nationalacademies.org/resource/24623/Human_Gene_Editing_Summary_of_Recommendations.pdf  
+**Use:** Foundational governance principles including well-being, transparency, due care, responsible science, respect for persons, fairness and transnational cooperation.  
+**Caution:** Published in 2017; read alongside later WHO guidance, subsequent scientific developments and current national law.
+
+## Supplementary source-integrity note
+
+The new entries were checked against official institutional or authoritative public pages on 29 December 2026. They establish the stated scope of the organizations or documents only. They do not establish the quality of every research output, current availability of individual researchers, institutional endorsement or any relationship with CIVILIZATION 10,000. Full-text review, exact passage capture, methodological appraisal and citation chaining remain required before formal research conclusions.
