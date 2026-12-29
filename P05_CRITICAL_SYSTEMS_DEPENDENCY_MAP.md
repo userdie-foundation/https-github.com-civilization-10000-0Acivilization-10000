@@ -59,6 +59,10 @@ The following are **candidate edges for evidence collection**, not a claim that 
 
 The labels above are starting classifications for the research programme. Before publication as a factual network, each D edge must be linked to exact source passages and a defined case; each I edge must be tested; each S edge must remain conditional unless empirical evidence supports reclassification.
 
+## 3A. Evidence-first sequencing: retrodictive case analysis
+
+Before assigning forward-looking cascade probabilities, apply the map retrospectively to documented cases. The 2025 Nature Communications framework develops its method through two historical global food-and-energy crises (2008 and 2022), illustrating the value of tracing observed stressors, triggers, system architecture, political economy, interventions and consequences. C10K should first select bounded regional/sectoral cases, reconstruct the observed sequence, compare competing explanations and record which candidate edges were actually active. Only then should forward stress scenarios be built. This does not validate the entire C10K graph or provide universal edge strengths.
+
 ## 4. Candidate cascade pathways for stress-testing
 
 These are conditional scenarios, not predictions:
