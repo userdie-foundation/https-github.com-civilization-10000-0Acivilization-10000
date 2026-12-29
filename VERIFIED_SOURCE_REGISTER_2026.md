@@ -404,3 +404,39 @@ Publisher: https://www.cambridge.org/core/journals/global-sustainability/article
 ## Verification note
 
 Publisher or bibliographic landing pages were checked on 29 December 2026. This establishes traceable bibliographic records and supports the limited summaries above. It does not establish full-text appraisal, independent replication, completeness of the source universe or institutional endorsement. Review protocols must retrieve and appraise full texts and supplements before final claims are made.
+
+
+## P05 case-study source additions — 30 December 2026
+
+The following sources were checked during the first retrodictive reconstruction of the 2007–2009 global food–energy crisis. They provide authoritative historical context and selected evidence passages; they do not constitute a complete source universe or an independent causal decomposition.
+
+### P05 — Historical food–energy crisis case A
+
+**S60. Food and Agriculture Organization of the United Nations (2011).** _Addressing High Food Prices: A Synthesis Report of FAO Policy Consultations at Regional and Subregional Level_. Rome, October 2011.  
+Source: https://www.fao.org/4/mc284e/mc284e00.pdf  
+**Use:** Retrospective synthesis of the 2007–2008 food-price crisis and regional policy consultations. The executive summary and introduction identify low cereal stocks, poor harvests, high energy and input costs, biofuel demand, export restrictions, panic buying and underinvestment as contributing conditions. The report also records implementation and information gaps in policy response.  
+**Caution:** Consultation synthesis and institutional retrospective, not a causal econometric decomposition. The reported hunger estimate must be kept distinct from poverty estimates using other methods.
+
+**S61. Wright, B. D. & Bobenrieth, E. (2009).** “The food price crisis of 2007/2008: Evidence and implications.” Special feature in FAO _Food Outlook_, December 2009.  
+Source: https://www.fao.org/4/ak341e/ak341e13.htm  
+**Use:** Commodity-market analysis of grain prices, stocks-to-use, substitution among wheat, maize and rice, biofuel demand, demand growth in China and India, and export restrictions. It argues that low aggregate stocks and market fundamentals better explain the price spike than a dominant speculation mechanism.  
+**Caution:** The FAO page explicitly states that this special feature was contributed by external university authors and that the views do not necessarily reflect FAO's official opinion. Treat as a scholarly interpretation hosted by FAO, not an official FAO institutional position. The authors' conclusions should be compared with alternative studies.
+
+**S62. World Bank (2009).** _Global Economic Prospects 2009: Commodities at the Crossroads_. DOI: https://doi.org/10.1596/978-0-8213-7799-4  
+Source: https://thedocs.worldbank.org/en/doc/187871610468956288-0050022021/original/GlobalEconomicProspects2009.pdf  
+**Use:** Analysis of commodity markets, energy and agricultural input costs, biofuel demand, trade-policy effects, food-price pass-through and poverty impacts. Includes regional differences and model-based poverty estimates.  
+**Caution:** Staff report; the report itself notes data and modelling limits. Distinguish international dollar prices from domestic real prices and modelled estimates from observed individual outcomes.
+
+**S63. International Monetary Fund (2008).** _World Economic Outlook Update: Global Slowdown and Rising Inflation_, July 2008; and “Food and Fuel Prices—Recent Developments, Macroeconomic Impact, and Policy Responses.”  
+Sources: https://www.imf.org/en/publications/weo/issues/2016/12/31/global-slowdown-and-rising-inflation ; https://www.imf.org/external/np/pp/eng/2008/063008.pdf  
+**Use:** Contemporaneous macroeconomic assessment of food and fuel price pressures, low inventories, weather-related production problems, biofuel demand, energy and fertilizer costs, export restrictions and policy options. The IMF analysis distinguishes underlying price drivers from short-term financial-market effects.  
+**Caution:** Contemporaneous assessment; compare with later commodity-specific research and retain the distinction between short-term financial effects and claims of a dominant speculation-driven price bubble.
+
+**S64. United Nations (2008).** _A Context Analysis_, letter/report dated 16 July 2008.  
+Source: https://static.un.org/en/ga/president/62/pdf/letters/20080716-food.pdf  
+**Use:** Contemporaneous policy record describing weather and production conditions, energy and fertilizer costs, biofuel expansion, export restrictions and importer purchasing responses.  
+**Caution:** Policy context document; not a standalone causal estimate.
+
+## Source verification note
+
+Exact passages were examined in the FAO synthesis report, the FAO-hosted special feature, and the World Bank report. IMF and UN sources were checked against their public report pages and available published summaries; additional full-text passage extraction remains pending. The special feature under S61 is explicitly distinguished from FAO's official institutional view.
