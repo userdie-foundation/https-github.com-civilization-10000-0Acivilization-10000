@@ -344,3 +344,63 @@ Source: https://www.cambridge.org/core/journals/global-sustainability/article/sy
 ## Source verification note
 
 Publisher or bibliographic landing pages were checked for these entries on 29 December 2026. This confirms bibliographic traceability and the stated publication record, not independent replication or complete full-text appraisal by CIVILIZATION 10,000. For S50, the erratum is explicitly recorded so that the corrected version is used.
+
+
+## Sources supporting P01 and P05 scoping reviews — 29 December 2026
+
+These records were checked against publisher or bibliographic landing pages. They are source anchors for preliminary scoping, not a claim of exhaustive coverage or full independent appraisal of every underlying study.
+
+### P01 — Human oversight, control and accountability in AI
+
+**S51. Sebastian, G., Kodappully Ravy, D. & Sahadevan, J. (2026).** “Is a human in the loop all you need? A systematic review of trust, oversight, and accountability in AI-assisted decision making.” *Acta Psychologica*, 271, 108146. DOI: https://doi.org/10.1016/j.actpsy.2026.108146  
+Publisher: https://www.sciencedirect.com/science/article/pii/S0001691826019487  
+Bibliographic record: https://pubmed.ncbi.nlm.nih.gov/43077888/  
+**Use:** PRISMA 2020 systematic review reporting synthesis of 99 studies. Integrates trust calibration, reliance, verification, intervention, override, decision authority and accountability.  
+**Caution:** Authors state oversight diagnostics and behavioural accountability measures require validation. Supplementary study-level extraction is described as available on request; independent re-analysis of all included records is not claimed here.
+
+**S52. Agbabiaka, O., Ojo, A. & Connolly, N. (2025).** “Requirements for trustworthy AI-enabled automated decision-making in the public sector: A systematic review.” *Technological Forecasting and Social Change*, article 124076. DOI: https://doi.org/10.1016/j.techfore.2025.124076  
+Publisher: https://www.sciencedirect.com/science/article/pii/S0040162525001076  
+**Use:** Identifies 18 aggregate trustworthiness requirements and maps them to trust dimensions and the OECD AI lifecycle.  
+**Caution:** Authors report database, language and publication-type restrictions; proposed frameworks are conceptual and require empirical validation.
+
+**S53. Tsamados, A., Floridi, L. & Taddeo, M. (2025; published online 28 May 2024).** “Human control of AI systems: from supervision to teaming.” *AI and Ethics*, 5, 1535–1548. DOI: https://doi.org/10.1007/s43681-024-00489-4  
+Publisher: https://link.springer.com/article/10.1007/s43681-024-00489-4  
+**Use:** Compares supervisory human control and human–machine teaming; examines control of foundation-model systems and the importance of operational, socio-technical and governance dimensions.  
+**Caution:** Conceptual review with particular emphasis on defence and security; transfer to other sectors requires contextual testing.
+
+### P05 — Systemic risk, cascading failure and resilience
+
+**S54. Arnscheidt, C. W. et al. (2025).** “Systemic contributions to global catastrophic risk.” *Global Sustainability*, 8, e19. DOI: https://doi.org/10.1017/sus.2025.20  
+Publisher: https://www.cambridge.org/core/journals/global-sustainability/article/systemic-contributions-to-global-catastrophic-risk/C9DCBFE8C24F8CA1505F61DC61E9822B  
+Erratum: https://doi.org/10.1017/sus.2025.10015  
+**Use:** Review framework linking hazards, vulnerabilities, amplification and latent risk; integrates systemic-risk and global-catastrophic-risk research.  
+**Caution:** Authors explicitly describe the framework as a simplification, not a complete causal model. Post-collapse pathways are acknowledged as speculative.
+
+**S55. “A systemic risk assessment methodological framework for the global polycrisis” (2025).** *Nature Communications*, 16, 7382. DOI: https://doi.org/10.1038/s41467-025-62029-w  
+Publisher: https://www.nature.com/articles/s41467-025-62029-w  
+**Use:** Methodological perspective that examines two recent global food and energy systemic crises and proposes a framework for cross-system risk assessment.  
+**Caution:** A methodological framework and case analysis do not establish a universal model or calibrated global catastrophe probabilities.
+
+**S56. “An interdisciplinary review of systemic risk factors leading up to existential risks” (2024).** *Progress in Disaster Science*, 22, 100326. DOI: https://doi.org/10.1016/j.pdisas.2024.100326  
+Publisher: https://www.sciencedirect.com/science/article/pii/S2590061724000164  
+**Use:** Reviews cross-disciplinary systemic-risk research, identifies overlapping concepts and calls for more aligned vocabulary and methods.  
+**Caution:** The need for interdisciplinary integration is not itself evidence that one integrated model has been validated.
+
+**S57. Hochrainer-Stigler, S. et al. (2024).** “Managing systemic risk through transformative change: Combining systemic risk analysis with knowledge co-production.” *One Earth*. DOI: https://doi.org/10.1016/j.oneear.2024.04.014  
+Publisher: https://www.sciencedirect.com/science/article/pii/S2590332224002045  
+**Use:** Discusses the operationalization gap between systemic-risk analysis and policy, and proposes knowledge co-production and risk-layering approaches.  
+**Caution:** Perspective proposing an approach; effectiveness must be evaluated in specific contexts.
+
+**S58. Ciullo, A., Franzke, C. L. E., Scheffran, J. & Sillmann, J. (2025).** “Climate-driven systemic risk to the sustainable development goals.” *PLOS Climate*. DOI: https://doi.org/10.1371/journal.pclm.0000564  
+Publisher: https://journals.plos.org/climate/article?id=10.1371/journal.pclm.0000564  
+**Use:** Identifies transmission channels through which local climate impacts can cascade across sectors, regions and scales.  
+**Caution:** Climate-related pathways are one part of systemic risk; do not generalize them automatically to all hazard classes.
+
+**S59. Schweizer, P.-J. & Juhola, S. (2024).** “Navigating systemic risks: Governance of and for systemic risks.” *Global Sustainability*.  
+Publisher: https://www.cambridge.org/core/journals/global-sustainability/article/navigating-systemic-risks-governance-of-and-for-systemic-risks/A494042ABD14797BF80D1EC4F886BFAA  
+**Use:** Reviews governance challenges arising from tightly coupled systems and cross-boundary cascading effects.  
+**Caution:** Governance concepts require empirical evaluation in specific institutional and regional settings.
+
+## Verification note
+
+Publisher or bibliographic landing pages were checked on 29 December 2026. This establishes traceable bibliographic records and supports the limited summaries above. It does not establish full-text appraisal, independent replication, completeness of the source universe or institutional endorsement. Review protocols must retrieve and appraise full texts and supplements before final claims are made.
