@@ -295,3 +295,52 @@ Source: https://www.sciencedirect.com/science/article/pii/S2590061724000164
 ## Additional source-integrity note
 
 These records support the preliminary synthesis in `GLOBAL_SCIENTIFIC_KNOWLEDGE_MAP.md`. The map's claims remain provisional until full-text methods and relevant passages are independently checked. Publication year, source type and peer-review status should be retained when these sources are reused.
+
+
+## Additional peer-reviewed research anchors — 29 December 2026
+
+The following publications were checked against publisher or bibliographic records during preparation of C10K-FRQ-001 v1.0. They support question scoping; they do not establish that the initiative's questions are novel. Full-text appraisal and exact claim-to-passage extraction remain required.
+
+### D1 — Human Evolution
+
+**S45. MemarMoshrefi, D., Johnson, O. L. & Huber, C. D. (2026).** “Insights into human adaptation from ancient DNA.” *Nature Genetics*, 58, 1005–1018. Published 28 April 2026.  
+Source: https://www.nature.com/articles/s41588-026-02562-6  
+**Use:** Review of ancient-genome approaches to reconstructing changes in allele frequencies and selection associated with diet, mobility, pathogen exposure and environment.  
+**Caution:** Review synthesis; selection signals and their interpretation remain sensitive to demographic history, data coverage and methodological assumptions.
+
+**S46. Cousins, T., Scally, A. & Durbin, R. (2025).** “A structured coalescent model reveals deep ancestral structure shared by all modern humans.” *Nature Genetics*, 57, 856–864. DOI: https://doi.org/10.1038/s41588-025-02117-1  
+Source: https://www.nature.com/articles/s41588-025-02117-1  
+**Use:** Introduces a coalescent-based hidden Markov model for ancestral population structure and applies it to simulated and real genomic data.  
+**Caution:** Interpret the inferred demographic model within its assumptions and compare it with alternative models; do not treat one reconstruction as a final consensus account of human origins.
+
+### D2 — Artificial Intelligence and Autonomous Systems
+
+**S47. Sebastian, G., Kodappully Ravy, D. & Sahadevan, J. (2026).** “Is a human in the loop all you need? A systematic review of trust, oversight, and accountability in AI-assisted decision making.” *Acta Psychologica*, 271, 108146. DOI: https://doi.org/10.1016/j.actpsy.2026.108146  
+Source: https://www.sciencedirect.com/science/article/pii/S0001691826019487  
+**Use:** Systematic review of 99 publications; integrates trust, reliance, human verification and intervention, decision authority and accountability. The review reports that the formal presence of a human does not itself guarantee meaningful oversight.  
+**Caution:** Review coverage and included study designs delimit the conclusions. Oversight diagnostics and behavioural accountability measures require further validation.
+
+### D3 — Consciousness and Intelligence
+
+**S48. Butlin, P. et al. (2026).** “Identifying indicators of consciousness in AI systems.” *Trends in Cognitive Sciences*, 30(6), 488–501. DOI: https://doi.org/10.1016/j.tics.2025.10.011  
+Source: https://pubmed.ncbi.nlm.nih.gov/41219038/  
+**Use:** Proposes deriving indicators for assessing possible AI consciousness from neuroscientific theories, while addressing risks of both under-attribution and over-attribution.  
+**Caution:** The article does not establish that current AI systems are conscious. Indicator selection depends on contested theories and assumptions about their applicability to artificial systems.
+
+### D4 — Space and Interstellar Civilization
+
+**S49. Kapoor, P., Yadav, R. B., Agrawal, N., Gaur, S. & Arora, R. (2025).** “Long duration space missions: Challenges and prospects in sustaining humans in space.” *Life Sciences in Space Research*, 47, 14–31. DOI: https://doi.org/10.1016/j.lssr.2025.05.001  
+Source: https://pubmed.ncbi.nlm.nih.gov/41136014/  
+**Use:** Review of physiological challenges for long-duration missions, including microgravity and ionizing radiation and their effects across multiple body systems.  
+**Caution:** A review of known spaceflight stressors does not demonstrate the feasibility of self-sustaining settlements or interstellar travel.
+
+### D7 — Humanity, Ethics and Existential Risk
+
+**S50. Arnscheidt, C. W. et al. (2025).** “Systemic contributions to global catastrophic risk.” *Global Sustainability*, 8, e19. DOI: https://doi.org/10.1017/sus.2025.20  
+Source: https://www.cambridge.org/core/journals/global-sustainability/article/systemic-contributions-to-global-catastrophic-risk/C9DCBFE8C24F8CA1505F61DC61E9822B  
+**Use:** Review framework connecting hazards and vulnerabilities generated within global systems and discussing complex adaptive systems, systemic risk assessment and mitigation.  
+**Caution:** Conceptual synthesis; it is not a calibrated probability model or a ranking of catastrophic risks. Note the publisher's 4 August 2025 erratum: https://doi.org/10.1017/sus.2025.10015.
+
+## Source verification note
+
+Publisher or bibliographic landing pages were checked for these entries on 29 December 2026. This confirms bibliographic traceability and the stated publication record, not independent replication or complete full-text appraisal by CIVILIZATION 10,000. For S50, the erratum is explicitly recorded so that the corrected version is used.
