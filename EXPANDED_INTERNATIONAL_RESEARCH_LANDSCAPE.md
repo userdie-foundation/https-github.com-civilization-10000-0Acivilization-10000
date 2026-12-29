@@ -155,3 +155,135 @@ No question should be labelled “unanswered” or “novel” until systematic 
 5. Use these institutional references to identify complementary methods and open questions, not to imitate their organisational structures.
 
 **Prepared for CIVILIZATION 10,000.** This document is a research-planning instrument only.
+
+
+---
+
+## 7. Supplementary verification pass — 29 December 2026
+
+This section adds a second pass against current official institutional pages. It supplements, rather than silently replaces, the initial entries above. The purpose is to improve the coverage of current research capabilities and distinguish active programme descriptions from historical institutional structures.
+
+### D1 — Human evolution and ancient genomics: additional verified detail
+
+**Max Planck Institute for Evolutionary Anthropology (MPI-EVA).** Current official pages identify research groups in advanced DNA sequencing, ancient genomes and contemporary health, computational ancient genomics, hominin palaeogenomics, ancient environmental genomics, genome engineering and repair, human origins, and human behaviour/ecology/culture. The institute's Human Origins department describes integration of fossils and archaeological discoveries with imaging, quantitative anatomy, biomechanics and studies of living primates.
+
+**Additional official sources checked:**
+- Research group overview: https://www.eva.mpg.de/research-groups/overview/
+- Department of Human Origins: https://www.eva.mpg.de/human-origins/index/
+- Ancient environmental genomics: https://www.eva.mpg.de/genetics/ancient-environmental-genomics/
+- Hominin palaeogenomics (HOPE): https://www.eva.mpg.de/genetics/hominin-palaeogenomics/overview/
+
+**Cambridge Human Evolutionary Studies.** The Department of Archaeology describes a multidisciplinary programme linking palaeontology, genomics, cognitive science, behavioural ecology and archaeology, with research on human evolution in Africa, hunter-gatherer behaviour, cultural evolution, health and disease, and computational approaches.
+
+Source: https://www.arch.cam.ac.uk/research/research-themes/human-evolutionary-studies
+
+**Implication:** D1 should be mapped as several evidence streams, not a single “human evolution” field: fossil/anatomical, genomic/population, archaeological, behavioural/ecological, cognitive and cultural-linguistic. Their units of analysis and uncertainty differ.
+
+### D3 — Consciousness science: additional verified detail
+
+**Sussex Centre for Consciousness Science.** The Centre's current research pages describe a cross-school programme combining neuroscience, psychology, informatics, philosophy, mathematics and computational modelling. Specific methods include neuroimaging, psychophysics, cognitive-behavioural methods and EEG/MEG analysis. The Centre also describes open-science and computational reproducibility practices.
+
+Sources:
+- https://www.sussex.ac.uk/research/centres/sussex-centre-for-consciousness-science/
+- https://www.sussex.ac.uk/research/centres/sussex-centre-for-consciousness-science/research/theory
+- https://www.sussex.ac.uk/research/centres/sussex-centre-for-consciousness-science/research/plm
+
+**UCL Centre for Consciousness Research.** UCL's public pages describe an interdisciplinary centre focused on scientific understanding of ordinary and non-ordinary conscious experience, combining neurobiology, psychology, phenomenology and computational modelling.
+
+Sources:
+- https://www.uccr.uk/
+- https://www.ucl.ac.uk/brain-sciences/pals/research/experimental-psychology/research/ucl-centre-consciousness-research/about-ucl-centre-consciousness-research
+
+**Implication:** the initiative's D3 review should compare theoretical predictions and operational measures, not merely list theories. It should distinguish first-person reports, behavioural proxies, neural correlates and claims about subjective experience. A research institution's focus on consciousness does not mean the field has reached consensus.
+
+### D4 — Astrobiology and space biology: current programme distinction
+
+**NASA Astrobiology Program.** NASA's current programme page describes research on prebiotic chemistry and life's origins, co-evolution of life and Earth, habitable environments, the search for life beyond Earth, and research informing Moon-to-Mars exploration and planetary protection.
+
+Sources:
+- https://science.nasa.gov/astrobiology/at-nasa/
+- https://astrobiology.nasa.gov/research/
+- https://www.nasa.gov/ames/core-area-of-expertise-biology-and-astrobiology/
+
+**NASA Ames Space Science and Astrobiology Division.** The Division describes expertise across astrophysics, planetary systems and exobiology, including theoretical, observational, experimental and instrument-development work.
+
+Source: https://www.nasa.gov/space-science-and-astrobiology-at-ames/who-we-are/
+
+**Status caution:** older public materials refer to the NASA Astrobiology Institute (NAI), a distributed organization of selected teams. That legacy description should not be used as proof that NAI is currently operating in the same form. Current mapping should use the NASA Astrobiology Program and current NASA division pages unless a dated official source confirms a specific institute structure.
+
+**Implication:** maintain separate D4 subfields for astrobiology (origin, evolution and distribution of life), space biology (effects of spaceflight conditions on organisms), human spaceflight health/life support, planetary protection and speculative interstellar scenarios. Do not collapse these into a single maturity level.
+
+### D5 — Comparative civilizational history and social complexity: additional references
+
+**Oxford World History Lab / Seshat.** The World History Lab describes quantitative world-history research from the Neolithic to the present and the use of anthropology, history, archaeology, digital humanities and data science. Seshat's public methodology explains its sampling of world regions and natural geographic areas and the challenges of comparing historical evidence with uneven coverage.
+
+Sources:
+- https://www.cssc.ox.ac.uk/world-history-lab
+- https://seshatdatabank.info/how-we-work
+- https://seshatdatabank.info/seshat-projects
+
+**Complexity Science Hub — Social Complexity & Collapse.** The Hub describes combining historical data, quantitative analysis, cliodynamics and agent-based modelling to test explanations for the emergence and breakdown of complex societies. Its public materials also identify the Seshat database as an empirical resource.
+
+Source: https://csh.ac.at/research/research-topic/social-complexity-collapse/
+
+**Implication:** this is a particularly relevant evidence base for the 10,000-year horizon, but historical patterns must not be converted into deterministic laws. Sampling, coding, missing records, causal identification and regional representation should be explicit in every synthesis.
+
+### D6 — Biotechnology and human-enhancement governance: additional references
+
+**Wellcome Sanger Institute.** Public policy material distinguishes genome editing used as a laboratory research tool from applications that may affect human health, reproduction or ecosystems. Its research-policy page describes open data, human-material governance, animal research policy and policy engagement.
+
+Sources:
+- https://www.sanger.ac.uk/about/influencing-policy/genomics-and-genome-editing-nhs/
+- https://www.sanger.ac.uk/about/research-policies/
+
+**World Health Organization.** WHO describes distinct categories of somatic, germline and heritable human genome editing and the need for national and transnational governance. Its framework is a global public-health reference, not a replacement for domestic law.
+
+Sources:
+- https://www.who.int/health-topics/human-genome-editing
+- https://www.who.int/health-topics/human-genome-editing/ensuring-responsible-use-of-life-sciences-research
+- https://www.who.int/publications/i/item/9789240030381
+
+**UK Research and Innovation / Medical Research Council.** The MRC's guidance on genome editing in human cells was marked updated 1 December 2026. It distinguishes laboratory research, non-heritable somatic applications and heritable germline interventions, and references UK regulatory requirements.
+
+Source:
+- https://www.ukri.org/councils/mrc/guidance-for-applicants/policies-and-guidance-for-researchers/genome-editing-in-human-cells/
+
+**National Academies of Sciences, Engineering, and Medicine.** Its 2017 report identifies principles including well-being, transparency, due care, responsible science, respect for persons, fairness and transnational cooperation. It remains a foundational reference, but should be read alongside later WHO guidance and current jurisdiction-specific law.
+
+Sources:
+- https://www.nationalacademies.org/read/24623
+- https://nap.nationalacademies.org/resource/24623/Human_Gene_Editing_Summary_of_Recommendations.pdf
+
+**Implication:** D6 research should separate therapeutic, preventive, assistive, elective enhancement and heritable applications. Scientific feasibility, clinical safety, ethical permissibility and social legitimacy are different questions. This mapping proposes no experimental or human-participant activity.
+
+## 8. Cross-domain methodological conclusions
+
+The supplementary pass reinforces five design requirements for CIVILIZATION 10,000:
+
+1. **Disaggregate broad domains into evidence streams.** “Human evolution”, “consciousness”, “space civilization” and “biotechnology” each contain subfields with different methods and evidence maturity.
+2. **Keep the claim type visible.** Institutional remit, active research project, published finding, policy recommendation and future scenario are not interchangeable forms of evidence.
+3. **Treat deep-time history comparatively, not deterministically.** Historical databases can test hypotheses, but cannot mechanically forecast a future civilization.
+4. **Separate technical possibility from normative permission.** This is especially important for AI autonomy, genome editing, human enhancement and off-Earth settlement.
+5. **Make uncertainty and geographic coverage auditable.** The current scan is English-language weighted and cannot support novelty claims or a global ranking.
+
+## 9. Updated candidate questions for systematic review
+
+- **D1:** How can ancient genomic, fossil, archaeological, ecological and cultural evidence be integrated without genetic determinism?
+- **D3:** Which consciousness-related constructs are operationally measurable, which methods are theory-dependent, and how do competing theories fare against shared tests?
+- **D4:** What biological, ecological, engineering and governance constraints dominate long-duration human presence beyond Earth, and what is the evidence maturity of each?
+- **D5:** Which mechanisms of social complexity, institutional resilience, crisis and recovery recur across historical settings, and which remain context-dependent?
+- **D6:** How should future-facing biotechnology scenarios distinguish therapy, prevention, enhancement, heritability, equity and intergenerational risk?
+- **Cross-domain:** What common standards are needed to compare evidence and uncertainty across 100-, 500-, 1,000- and 10,000-year horizons?
+
+These are review questions, not claims that the questions are novel or unanswered.
+
+## 10. Verification and next steps
+
+1. Update the master source register with exact source type, publication date, date checked and the claim each source supports.
+2. Move from institutional pages to peer-reviewed reviews, primary studies, datasets and methods papers.
+3. Extend the search beyond English-language sources and include underrepresented regions.
+4. Verify current researcher roles and recent publications before creating any named-expert candidate list.
+5. Complete the systematic/scoping review protocol before describing a gap as confirmed.
+6. Establish independent methodological and ethics review requirements before any external outreach.
+
+**Review status:** selective institutional desk scan; not a systematic literature review. No partnership, endorsement, institutional access, expert appointment or funding is claimed.
