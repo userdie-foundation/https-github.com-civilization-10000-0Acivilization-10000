@@ -33,6 +33,8 @@ Baseline year: 2026. These are analytical reference points, not forecasts.
 Human dignity; scientific discipline; intellectual openness; transparent uncertainty; plural futures; intergenerational and ecological responsibility; responsible innovation; transparency and correction.
 
 ## Repository documents
+- [Pilot Scoping Cards — 2027](PILOT_SCOPING_CARDS_2027.md)
+- [Verified Source Register — 2026](VERIFIED_SOURCE_REGISTER_2026.md)
 - [Preliminary Research Gap Analysis](RESEARCH_GAP_ANALYSIS.md)
 - [Systematic and Scoping Review Protocol](SYSTEMATIC_REVIEW_PROTOCOL.md)
 - [Fundamental Research Questions](FUNDAMENTAL_RESEARCH_QUESTIONS.md)
