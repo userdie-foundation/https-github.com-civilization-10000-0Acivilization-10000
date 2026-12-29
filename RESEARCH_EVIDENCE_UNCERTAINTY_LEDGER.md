@@ -145,3 +145,71 @@ No exact passage should be invented from an abstract or search snippet. If full 
 ## 8. Status statement
 
 This ledger is an initial operating structure with six substantive records linked to P01 and P05. It is not a completed evidence synthesis. The next research pass should prioritize full-text passage verification, counter-evidence and case-level evidence for the dependency edges.
+
+
+## 9. New case-A evidence records — 30 December 2026
+
+### P05-E004 — Low cereal stocks amplified the 2007–2008 price response
+- **Question:** P05 — How do buffers and vulnerabilities shape cross-system disruption?
+- **Claim:** Low aggregate cereal stocks reduced the capacity of inventories to cushion production and demand shocks during the 2007–2008 food-price crisis.
+- **Status:** SF — supported within the global cereal-market analysis examined; not a universal statement about every commodity or national reserve.
+- **Sources:** S60 — FAO (2011), _Addressing High Food Prices_; S61 — Wright & Bobenrieth (2009), FAO _Food Outlook_ special feature.
+- **Evidence locator:** S60, PDF lines 298–307 and 408–426; S61, sections “Consumption, stocks and their responses to price” and “Why were aggregate stocks low in 2007/2008?” at https://www.fao.org/4/ak341e/ak341e13.htm.
+- **Scope:** Global cereal markets, especially wheat, maize and rice, during 2007–2008.
+- **Limitations:** Aggregate stock estimates are imperfect; commodity-specific stock positions differed. S61 is a scholarly contribution hosted by FAO, not an official FAO position.
+- **Contradictions / qualifiers:** Rice stocks were not unusually low in the same way as wheat stocks in 2007/08; avoid a uniform “all grains depleted” claim.
+- **Next evidence:** Monthly commodity stock-to-use series and country-level reserve data.
+- **Linked output:** P05_CASE_A_2007_2009_FOOD_ENERGY_CRISIS_RECONSTRUCTION.md.
+
+### P05-E005 — Energy-market conditions transmitted to agricultural input costs
+- **Question:** P05.
+- **Claim:** Higher oil and energy prices increased agricultural production and delivery costs through fuel, irrigation, fertilizer and transport channels.
+- **Status:** SF — supported as a documented transmission mechanism; the global magnitude is not estimated in the C10K reconstruction.
+- **Sources:** S60 — FAO (2011); S62 — World Bank (2009); S63 — IMF (2008).
+- **Evidence locator:** S60, PDF lines 411–420; S62, Chapter 2 section “The boom in agricultural prices reflects both high costs stemming from oil prices and increased demand from biofuels”; S63, July 2008 WEO update and related policy paper.
+- **Scope:** Agricultural input and distribution channels; exposure differs by crop, production system and country.
+- **Limitations:** Cost shares and pass-through are not uniform; do not generalize country examples as global coefficients.
+- **Next evidence:** Crop- and region-specific energy/fertilizer cost series.
+- **Linked output:** P05 case A reconstruction; P05 dependency map.
+
+### P05-E006 — Export restrictions and panic buying amplified market stress
+- **Question:** P05.
+- **Claim:** Export restrictions, panic buying and hoarding during the 2007–2008 crisis disrupted international food markets and could intensify stress for import-dependent buyers.
+- **Status:** SF — supported as an amplification mechanism; country- and commodity-specific effects require further tracing.
+- **Sources:** S60 — FAO (2011); S61 — Wright & Bobenrieth (2009); S62 — World Bank (2009); S64 — UN (2008).
+- **Evidence locator:** S60, PDF lines 305–307 and 458–462; S61, section “Why were aggregate stocks low in 2007/2008?”; S62, Chapter 3 discussion of multilateral and trade policies.
+- **Scope:** International food trade, particularly cereal and rice markets, 2007–2008.
+- **Limitations:** Policy announcements do not prove implementation or effect size; a complete chronology of national restrictions and trade volumes remains outstanding.
+- **Next evidence:** Country-level restriction dates, affected products, export volumes, alternative suppliers and bilateral flows.
+- **Linked output:** P05 case A reconstruction; P05 dependency map.
+
+### P05-E007 — Household effects depended on local pass-through and net buyer/seller position
+- **Question:** P05.
+- **Claim:** The welfare effects of international food-price increases varied by domestic price transmission, household food-budget share, net food-buyer/seller position and rural/urban context.
+- **Status:** SF — supported by World Bank and FAO analysis; individual-country effects remain heterogeneous.
+- **Sources:** S60 — FAO (2011); S62 — World Bank (2009).
+- **Evidence locator:** S60, PDF lines 437–446; S62, Chapter 3, “Higher food prices and poverty,” especially the discussion of consumption and income channels and regional differences.
+- **Scope:** Developing-country household welfare during the 2005–2008 price increase.
+- **Limitations:** World Bank poverty effects are model-based and assumption-dependent; FAO hunger estimates use a different concept and methodology and must not be conflated.
+- **Next evidence:** Country household expenditure surveys, retail price series, social-protection coverage and nutrition outcomes.
+- **Linked output:** P05 case A reconstruction.
+
+### P05-E008 — The dominant role of financial speculation remains contested
+- **Question:** P05.
+- **Claim:** The evidence reviewed does not justify classifying financial speculation as the established principal cause of the 2007–2008 food-price crisis.
+- **Status:** UC — unresolved/contested.
+- **Sources:** S61 — Wright & Bobenrieth (2009); S63 — IMF (2008); contrasting interpretations should be added before stronger conclusions.
+- **Evidence locator:** S61, introduction and conclusion; S63, IMF analysis distinguishing underlying commodity-price drivers from short-term financial effects.
+- **Scope:** International grain and commodity markets during 2007–2008.
+- **Limitations:** The available sources do not settle every commodity-specific or short-term market effect; S61 is not an official FAO position.
+- **Next evidence:** Compare futures positions, inventories, cash-market basis, timing and alternative econometric studies.
+- **Linked output:** P05 case A reconstruction; P05 uncertainty register.
+
+## 10. Updated open evidence gaps
+
+1. Build monthly commodity-level series for wheat, maize and rice, including stocks-to-use and trade availability.
+2. Reconstruct country-level export restrictions and compare announced measures with observed trade flows.
+3. Add contrasting country cases for import dependence, domestic production, currency and social-protection capacity.
+4. Add alternative and counter-evidence on the financialization/speculation debate.
+5. Separate hunger, poverty, malnutrition, food availability and household access measures in all future comparisons.
+6. Complete full-text passage extraction for the IMF and UN sources before using them for detailed claims.
