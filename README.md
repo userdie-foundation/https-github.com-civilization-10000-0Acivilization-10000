@@ -50,6 +50,7 @@ Human dignity; scientific discipline; intellectual openness; transparent uncerta
 - [P05 — Critical Systems Dependency Map](P05_CRITICAL_SYSTEMS_DEPENDENCY_MAP.md)
 - [Research Evidence & Uncertainty Ledger](RESEARCH_EVIDENCE_UNCERTAINTY_LEDGER.md)
 - [P01/P05 — Publisher Source Passage Verification](P01_P05_SOURCE_PASSAGE_VERIFICATION.md)
+- [P05 — Retrodictive Food–Energy Case Study Protocol](P05_RETRODICTIVE_FOOD_ENERGY_CASE_STUDY_PROTOCOL.md)
 - [Research Programme 2027 — proposed](RESEARCH_PROGRAMME_2027.md)
 - [Initial Evidence Landscape — preliminary](INITIAL_EVIDENCE_LANDSCAPE.md)
 - [Foundational Charter](FOUNDATIONAL_CHARTER.md)
