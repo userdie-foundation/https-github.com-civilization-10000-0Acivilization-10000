@@ -34,6 +34,7 @@ Human dignity; scientific discipline; intellectual openness; transparent uncerta
 
 ## Repository documents
 - [Integrated Research Framework](CIVILIZATION_10000_RESEARCH_FRAMEWORK.md)
+- [Global Scientific Knowledge Map — seven domains](GLOBAL_SCIENTIFIC_KNOWLEDGE_MAP.md)
 - [International Research Landscape — Initial Mapping](INTERNATIONAL_RESEARCH_LANDSCAPE.md)
 - [Expanded International Research Landscape — Five Underrepresented Domains](EXPANDED_INTERNATIONAL_RESEARCH_LANDSCAPE.md)
 - [Research Competency and Expert Profile Register](RESEARCH_COMPETENCY_EXPERT_REGISTER.md)
