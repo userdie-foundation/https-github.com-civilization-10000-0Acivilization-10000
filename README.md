@@ -44,6 +44,8 @@ Human dignity; scientific discipline; intellectual openness; transparent uncerta
 - [Systematic and Scoping Review Protocol](SYSTEMATIC_REVIEW_PROTOCOL.md)
 - [Fundamental Research Questions — 100 questions](FUNDAMENTAL_RESEARCH_QUESTIONS.md)
 - [Priority Question–Source Crosswalk](PRIORITY_QUESTION_SOURCE_CROSSWALK.md)
+- [P01 — Human Oversight, Control and Accountability in AI](P01_HUMAN_OVERSIGHT_AI_REVIEW.md)
+- [P05 — Systemic Risk and Civilizational Resilience](P05_SYSTEMIC_RISK_RESILIENCE_REVIEW.md)
 - [Research Programme 2027 — proposed](RESEARCH_PROGRAMME_2027.md)
 - [Initial Evidence Landscape — preliminary](INITIAL_EVIDENCE_LANDSCAPE.md)
 - [Foundational Charter](FOUNDATIONAL_CHARTER.md)
