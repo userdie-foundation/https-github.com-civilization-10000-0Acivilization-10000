@@ -34,6 +34,8 @@ Human dignity; scientific discipline; intellectual openness; transparent uncerta
 
 ## Repository documents
 - [International Research Landscape — Initial Mapping](INTERNATIONAL_RESEARCH_LANDSCAPE.md)
+- [Expanded International Research Landscape — Five Underrepresented Domains](EXPANDED_INTERNATIONAL_RESEARCH_LANDSCAPE.md)
+- [Research Competency and Expert Profile Register](RESEARCH_COMPETENCY_EXPERT_REGISTER.md)
 - [Pilot Scoping Cards — 2027](PILOT_SCOPING_CARDS_2027.md)
 - [Verified Source Register — 2026](VERIFIED_SOURCE_REGISTER_2026.md)
 - [Preliminary Research Gap Analysis](RESEARCH_GAP_ANALYSIS.md)
