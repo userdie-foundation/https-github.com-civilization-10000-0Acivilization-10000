@@ -33,6 +33,9 @@ Baseline year: 2026. These are analytical reference points, not forecasts.
 Human dignity; scientific discipline; intellectual openness; transparent uncertainty; plural futures; intergenerational and ecological responsibility; responsible innovation; transparency and correction.
 
 ## Repository documents
+- [Fundamental Research Questions](FUNDAMENTAL_RESEARCH_QUESTIONS.md)
+- [Research Programme 2027 — proposed](RESEARCH_PROGRAMME_2027.md)
+- [Initial Evidence Landscape — preliminary](INITIAL_EVIDENCE_LANDSCAPE.md)
 - [Foundational Charter](FOUNDATIONAL_CHARTER.md)
 - [Research Architecture](RESEARCH_ARCHITECTURE.md)
 - [Research Methodology](METHODOLOGY.md)
