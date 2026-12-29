@@ -33,6 +33,7 @@ Baseline year: 2026. These are analytical reference points, not forecasts.
 Human dignity; scientific discipline; intellectual openness; transparent uncertainty; plural futures; intergenerational and ecological responsibility; responsible innovation; transparency and correction.
 
 ## Repository documents
+- [Integrated Research Framework](CIVILIZATION_10000_RESEARCH_FRAMEWORK.md)
 - [International Research Landscape — Initial Mapping](INTERNATIONAL_RESEARCH_LANDSCAPE.md)
 - [Expanded International Research Landscape — Five Underrepresented Domains](EXPANDED_INTERNATIONAL_RESEARCH_LANDSCAPE.md)
 - [Research Competency and Expert Profile Register](RESEARCH_COMPETENCY_EXPERT_REGISTER.md)
