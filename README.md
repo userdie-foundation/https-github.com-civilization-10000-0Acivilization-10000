@@ -48,6 +48,7 @@ Human dignity; scientific discipline; intellectual openness; transparent uncerta
 - [P05 — Systemic Risk and Civilizational Resilience](P05_SYSTEMIC_RISK_RESILIENCE_REVIEW.md)
 - [P01 — Effective Human Oversight Measurement Matrix](P01_EFFECTIVE_HUMAN_OVERSIGHT_MEASUREMENT_MATRIX.md)
 - [P05 — Critical Systems Dependency Map](P05_CRITICAL_SYSTEMS_DEPENDENCY_MAP.md)
+- [Research Evidence & Uncertainty Ledger](RESEARCH_EVIDENCE_UNCERTAINTY_LEDGER.md)
 - [Research Programme 2027 — proposed](RESEARCH_PROGRAMME_2027.md)
 - [Initial Evidence Landscape — preliminary](INITIAL_EVIDENCE_LANDSCAPE.md)
 - [Foundational Charter](FOUNDATIONAL_CHARTER.md)
