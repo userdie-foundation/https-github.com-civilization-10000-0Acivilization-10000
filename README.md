@@ -1,2 +1,48 @@
-# https-github.com-civilization-10000-0Acivilization-10000
-Independent Global Civilization Research Initiative - long-term research into humanity, intelligence, AI, consciousness and civilization across 100, 500, 1,000 and 10,000-year horizons.
+# CIVILIZATION 10,000
+
+**Independent Global Civilization Research Initiative**  
+**BEYOND HUMANITY. BEYOND TIME.**
+
+CIVILIZATION 10,000 is an independent international research initiative exploring possible trajectories of human civilization across 100-, 500-, 1,000- and 10,000-year horizons.
+
+## Purpose
+To develop scientifically disciplined, evidence-aware research and alternative scenarios concerning humanity, intelligence, artificial intelligence, consciousness, space, future societies, biology, ethics and existential risk.
+
+The initiative does not claim to predict one inevitable future. It makes uncertainty, assumptions, evidence quality and limitations explicit.
+
+## Research horizons
+| Horizon | Reference year |
+|---|---:|
+| 100 years | 2126 |
+| 500 years | 2526 |
+| 1,000 years | 3026 |
+| 10,000 years | 12026 |
+
+Baseline year: 2026. These are analytical reference points, not forecasts.
+
+## Seven research domains
+1. Human Evolution
+2. Artificial Intelligence and Autonomous Systems
+3. Consciousness and Intelligence
+4. Space and Interstellar Civilization
+5. Civilization Architecture and Future Societies
+6. Biology, Technology and Human Enhancement
+7. Humanity, Ethics and Existential Risk
+
+## Foundational principles
+Human dignity; scientific discipline; intellectual openness; transparent uncertainty; plural futures; intergenerational and ecological responsibility; responsible innovation; transparency and correction.
+
+## Repository documents
+- [Foundational Charter](FOUNDATIONAL_CHARTER.md)
+- [Research Architecture](RESEARCH_ARCHITECTURE.md)
+- [Research Methodology](METHODOLOGY.md)
+- [Governance Framework — proposed](GOVERNANCE.md)
+- [Roadmap 2027–2030 — proposed](ROADMAP_2027_2030.md)
+- [Research Register — candidate projects](RESEARCH_REGISTER.md)
+- [Risk and Ethics Framework](RISK_AND_ETHICS.md)
+
+## Independence and status
+CIVILIZATION 10,000 is a standalone initiative and is maintained separately from other projects. This repository does not imply formal legal incorporation, institutional endorsement, confirmed partnerships, appointed experts or approved research programmes. Candidate projects and governance arrangements remain proposed until their approval is documented.
+
+## Research integrity
+Distinguish evidence, established findings, interpretations, hypotheses, scenario assumptions and speculation. Preserve source provenance, methods, uncertainty, limitations and version history. Do not fabricate citations, data, affiliations or results.
