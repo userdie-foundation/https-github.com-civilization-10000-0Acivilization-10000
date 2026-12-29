@@ -174,3 +174,124 @@ Sources: https://www.nationalacademies.org/read/24623 ; https://nap.nationalacad
 ## Supplementary source-integrity note
 
 The new entries were checked against official institutional or authoritative public pages on 29 December 2026. They establish the stated scope of the organizations or documents only. They do not establish the quality of every research output, current availability of individual researchers, institutional endorsement or any relationship with CIVILIZATION 10,000. Full-text review, exact passage capture, methodological appraisal and citation chaining remain required before formal research conclusions.
+
+
+## Additional research anchors used in GLOBAL_SCIENTIFIC_KNOWLEDGE_MAP — 29 December 2026
+
+These records add peer-reviewed research and review sources beyond the institutional landscape. They were identified and checked at their public bibliographic or publisher landing pages during the knowledge-map research pass. Full-text appraisal and exact claim-to-passage extraction remain pending.
+
+### D1 — Human Evolution
+
+**S25. Ferrando-Bernal, M., Brand, C. M. & Capra, J. A. (2025).** “Inferring human phenotypes using ancient DNA: from molecules to populations.” *Current Opinion in Genetics & Development*, 90, 102283. DOI: https://doi.org/10.1016/j.gde.2024.102283  
+Source record: https://pubmed.ncbi.nlm.nih.gov/39612613/  
+**Use:** Review of advances and limits in inferring ancient phenotypes from ancient DNA; highlights difficulties predicting complex individual traits across evolutionary distances and the value of integrating molecular with non-genetic evidence.  
+**Caution:** Review-level synthesis; do not treat population-level genetic patterns as reliable individual behavioural predictions.
+
+**S26. Tournebize, R. & Chikhi, L. (2025).** “Ignoring population structure in hominin evolutionary models can lead to the inference of spurious admixture events.” *Nature Ecology & Evolution*, 9, 225–236.  
+Source: https://www.nature.com/articles/s41559-024-02591-6  
+**Use:** Demonstrates sensitivity of hominin admixture inference to population-structure assumptions.  
+**Caution:** The result concerns model assumptions and inference; do not generalize it as invalidating ancient DNA evidence as a whole.
+
+### D2 — Artificial Intelligence and Autonomous Systems
+
+**S27. “Establishing and evaluating trustworthy AI: overview and research challenges” (2024).** *Frontiers in Big Data*.  
+Source: https://www.frontiersin.org/journals/big-data/articles/10.3389/fdata.2024.1467222/full  
+**Use:** Synthesizes trustworthy-AI requirements including human agency and oversight, fairness, transparency, robustness, privacy/security and accountability; identifies conceptual and real-world evaluation challenges.  
+**Caution:** Conceptual synthesis; requirements need context-specific operational measures.
+
+**S28. Batool, A., Zowghi, D. & Bano, M. (2025).** “AI governance: a systematic literature review.” *AI and Ethics*, 5, 3265–3279.  
+Source: https://link.springer.com/article/10.1007/s43681-024-00653-w  
+**Use:** Systematic review of AI governance research and its risk, implementation and research-agenda themes.  
+**Caution:** Review scope and search strategy delimit conclusions; inspect full methods before relying on coverage claims.
+
+**S29. Stanger, A., Kraus, J., Lim, W., Millman-Perlah, G. & Schroeder, M. (2024).** “Terra Incognita: The Governance of Artificial Intelligence in Global Perspective.” *Annual Review of Political Science*, 27, 445–465. DOI: https://doi.org/10.1146/annurev-polisci-041322-042247  
+Source: https://www.annualreviews.org/content/journals/10.1146/annurev-polisci-041322-042247  
+**Use:** Review of AI governance in global perspective, including differences among state approaches and the interaction of technical safety with governance.  
+**Caution:** Interpret as a scholarly review, not a binding international consensus.
+
+**S30. Grey, M. & Segerie, C.-R. (2025).** “Safety by Measurement: A Systematic Literature Review of AI Safety Evaluation Methods.”  
+Source: https://arxiv.org/abs/2505.05541  
+**Use:** Taxonomy of AI safety evaluation approaches and challenges in measuring capabilities, propensities and control.  
+**Caution:** Preprint record; verify publication status, version and peer-review status before treating it as peer-reviewed evidence.
+
+### D3 — Consciousness and Intelligence
+
+**S31. Cogitate Consortium et al. (2025).** “Adversarial testing of global neuronal workspace and integrated information theories of consciousness.” *Nature*, 642, 133–142. DOI: https://doi.org/10.1038/s41586-025-08888-1  
+Source: https://www.nature.com/articles/s41586-025-08888-1  
+**Use:** Preregistered adversarial comparison of specific predictions from IIT and GNWT using multiple neural measurement modalities and an international consortium.  
+**Caution:** Tests specified predictions and conditions; it does not settle consciousness science or establish a universal theory.
+
+**S32. “An integrative, multiscale view on neural theories of consciousness” (2024).** *Neuron*.  
+Source: https://www.sciencedirect.com/science/article/pii/S0896627324000886  
+**Use:** Review of how different neural theories may address distinct aspects of consciousness and where mechanisms may converge.  
+**Caution:** Interpret as a theoretical synthesis, not consensus that the theories are equivalent.
+
+### D4 — Space and Interstellar Civilization
+
+**S33. “A second space age spanning omics, platforms and medicine across orbits” (2024).** *Nature*, 632, 995–1008.  
+Source: https://www.nature.com/articles/s41586-024-07586-8  
+**Use:** Perspective on multi-omics, precision medicine, physiological monitoring and biomedical research for spaceflight.  
+**Caution:** Research priorities and proposed methods do not prove long-term settlement capability.
+
+**S34. “The human biology of spaceflight” (2024).** *American Journal of Human Biology*. DOI: https://doi.org/10.1002/ajhb.24048  
+Source: https://onlinelibrary.wiley.com/doi/full/10.1002/ajhb.24048  
+**Use:** Argues for evolution-informed and biocultural approaches to understanding human functioning and adaptation in extreme spaceflight environments.  
+**Caution:** Conceptual/review contribution; astronaut cohorts and analogues have limitations for generalizing to populations or multi-generational settlements.
+
+**S35. “Projections of Earth’s technosphere: Scenario modeling, worldbuilding, and overview of remotely detectable technosignatures” (2025).** *Technological Forecasting and Social Change*, 218, 124194.  
+Source: https://www.sciencedirect.com/science/article/pii/S0040162525002252  
+**Use:** Develops multiple 1,000-year technosphere scenarios to examine conditional futures and possible technosignatures.  
+**Caution:** Scenario construction is not prediction; outputs depend on assumptions and selected drivers.
+
+**S36. Crawford, I. A. & Schulze-Makuch, D. (2024).** “Is the apparent absence of extraterrestrial technological civilizations down to the zoo hypothesis or nothing?” *Nature Astronomy*, 8, 44–49.  
+Source: https://www.nature.com/articles/s41550-023-02134-2  
+**Use:** Review of interpretations of the apparent absence of evidence for extraterrestrial technological civilizations.  
+**Caution:** The Fermi paradox remains open; proposed explanations are hypotheses, not established observations.
+
+### D5 — Civilization Architecture and Future Societies
+
+**S37. “Frequent disturbances enhanced the resilience of past human populations” (2024).** *Nature*, 629, 837–842.  
+Source: https://www.nature.com/articles/s41586-024-07354-8  
+**Use:** Comparative analysis of prehistoric population resilience over a 30,000-year record, examining associations between repeated disturbance and subsequent resilience.  
+**Caution:** Historical association is not a universal prescription or a deterministic forecast; assess case selection, proxy measures and causal assumptions.
+
+**S38. University of Oxford, Centre for the Study of Social Cohesion.** World History Lab.  
+Source: https://www.cssc.ox.ac.uk/world-history-lab  
+**Use:** Institutional research infrastructure for quantitative long-run world history and comparative social development.  
+**Caution:** Institutional description; assess the underlying datasets, coding and publications separately.
+
+**S39. Seshat: Global History Databank.** How We Work.  
+Source: https://seshatdatabank.info/how-we-work  
+**Use:** Methodological description of the construction and sampling of a comparative historical database.  
+**Caution:** Sampling design, source survival and coding decisions shape resulting comparisons.
+
+**S40. Complexity Science Hub.** Social Complexity & Collapse.  
+Source: https://csh.ac.at/research/research-topic/social-complexity-collapse/  
+**Use:** Research infrastructure connecting historical data, quantitative analysis, cliodynamics and agent-based modelling.  
+**Caution:** Historical patterns do not establish deterministic laws of collapse.
+
+### D7 — Humanity, Ethics and Existential Risk
+
+**S41. Jehn, F. U. et al. (2025).** “The state of global catastrophic risk research: a bibliometric review.” *Earth System Dynamics*, 16, 1053–1084. DOI: https://doi.org/10.5194/esd-16-1053-2025  
+Source: https://esd.copernicus.org/articles/16/1053/2025/  
+**Use:** Bibliometric mapping of 3,437 documents and ten clusters in global catastrophic and existential risk research.  
+**Caution:** Bibliometric coverage is shaped by databases and search terms; clusters do not quantify real-world risk.
+
+**S42. Sundaram, L. & Mani, L. (2025).** “Existential Risk and Global Catastrophic Risk: A Review.” Centre for the Study of Existential Risk.  
+Source: https://www.cser.ac.uk/work/existential-risk-and-global-catastrophic-risk-a-review/  
+**Use:** Overview of definitions, classification and governance of global catastrophic and existential risks.  
+**Caution:** Research-centre review; examine underlying sources and definitions.
+
+**S43. Arnscheidt, C. W. et al. (2025).** “Systemic contributions to global catastrophic risk.” *Cambridge Prisms: Global Sustainability*.  
+Source: https://www.cambridge.org/core/journals/global-sustainability/article/systemic-contributions-to-global-catastrophic-risk/C9DCBFE8C24F8CA1505F61DC61E9822B  
+**Use:** Conceptual framework connecting systemic features of global systems to catastrophic risk.  
+**Caution:** A framework informs analysis but does not by itself provide calibrated probabilities for specific hazards.
+
+**S44. “An interdisciplinary review of systemic risk factors leading up to existential risks” (2024).** *Progress in Disaster Science*, 22, 100326.  
+Source: https://www.sciencedirect.com/science/article/pii/S2590061724000164  
+**Use:** Reviews cross-disciplinary systemic risk factors and cascading interactions relevant to existential risk research.  
+**Caution:** Review conclusions depend on included disciplines and definitions; distinguish risk factors from causal estimates.
+
+## Additional source-integrity note
+
+These records support the preliminary synthesis in `GLOBAL_SCIENTIFIC_KNOWLEDGE_MAP.md`. The map's claims remain provisional until full-text methods and relevant passages are independently checked. Publication year, source type and peer-review status should be retained when these sources are reused.
