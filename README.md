@@ -33,6 +33,8 @@ Baseline year: 2026. These are analytical reference points, not forecasts.
 Human dignity; scientific discipline; intellectual openness; transparent uncertainty; plural futures; intergenerational and ecological responsibility; responsible innovation; transparency and correction.
 
 ## Repository documents
+- [Preliminary Research Gap Analysis](RESEARCH_GAP_ANALYSIS.md)
+- [Systematic and Scoping Review Protocol](SYSTEMATIC_REVIEW_PROTOCOL.md)
 - [Fundamental Research Questions](FUNDAMENTAL_RESEARCH_QUESTIONS.md)
 - [Research Programme 2027 — proposed](RESEARCH_PROGRAMME_2027.md)
 - [Initial Evidence Landscape — preliminary](INITIAL_EVIDENCE_LANDSCAPE.md)
