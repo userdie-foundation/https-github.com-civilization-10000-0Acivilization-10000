@@ -44,6 +44,10 @@ All indicators are **proposed operational candidates**, not validated psychometr
 | Remedy | Appeal accessibility and effectiveness: proportion of eligible affected persons able to submit an appeal and obtain a reasoned, independent review within the defined service standard | Appeals receiving independent reasoned review within standard / eligible appeals received; also report access and uptake separately | Appeal records, user research, service data | Low appeal volume may reflect barriers or lack of awareness, not absence of harm. |
 | Learning | Corrective learning closure: proportion of substantiated oversight failures that result in a documented corrective action and subsequent effectiveness check | Failures with verified corrective action / substantiated failures due for review | Incident register, change records, follow-up audit | Closing an action administratively is not evidence that recurrence risk fell. |
 
+## 3A. Performance and governance outcomes must remain separate
+
+The source verification pass confirms that human involvement does not guarantee performance gains over the better standalone human or AI baseline. Where feasible and ethically appropriate, comparative evaluations should include human-only, AI-only and human–AI conditions. Report task performance (for example, accuracy, error severity and decision time) separately from oversight and governance outcomes (verification, authority, traceability, answerability and remedy). A strong governance process can exist without a performance gain; high accuracy can coexist with hollow oversight. Do not infer human–AI synergy from improvement over only one baseline.
+
 ## 4. Minimum audit protocol (draft)
 
 ### A. Define the deployment
