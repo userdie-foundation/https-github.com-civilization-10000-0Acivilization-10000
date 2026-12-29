@@ -51,6 +51,7 @@ Human dignity; scientific discipline; intellectual openness; transparent uncerta
 - [Research Evidence & Uncertainty Ledger](RESEARCH_EVIDENCE_UNCERTAINTY_LEDGER.md)
 - [P01/P05 — Publisher Source Passage Verification](P01_P05_SOURCE_PASSAGE_VERIFICATION.md)
 - [P05 — Retrodictive Food–Energy Case Study Protocol](P05_RETRODICTIVE_FOOD_ENERGY_CASE_STUDY_PROTOCOL.md)
+- [P05 — Case A: 2007–2009 Food–Energy Crisis Reconstruction](P05_CASE_A_2007_2009_FOOD_ENERGY_CRISIS_RECONSTRUCTION.md)
 - [Research Programme 2027 — proposed](RESEARCH_PROGRAMME_2027.md)
 - [Initial Evidence Landscape — preliminary](INITIAL_EVIDENCE_LANDSCAPE.md)
 - [Foundational Charter](FOUNDATIONAL_CHARTER.md)
