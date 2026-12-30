@@ -440,3 +440,54 @@ Source: https://static.un.org/en/ga/president/62/pdf/letters/20080716-food.pdf
 ## Source verification note
 
 Exact passages were examined in the FAO synthesis report, the FAO-hosted special feature, and the World Bank report. IMF and UN sources were checked against their public report pages and available published summaries; additional full-text passage extraction remains pending. The special feature under S61 is explicitly distinguished from FAO's official institutional view.
+
+
+## P05 case-study source additions — 30 December 2026 (Case B)
+
+The following records support the preliminary reconstruction of the 2021–2023 food–energy–fertilizer shock. They are source anchors, not a claim of exhaustive coverage or complete causal attribution.
+
+### P05 — Historical food–energy crisis case B
+
+**S65. Food and Agriculture Organization of the United Nations (8 April 2022).** “War largely drives food prices to record levels, threatens global food security.”  
+Source: https://www.fao.org/new-york/news/news-detail/War-largely-drives-food-prices-to-record-levels-threatens-global-food-security/en  
+**Use:** Reports the March 2022 FAO Food Price Index at 159.3 points, 12.6% above February and 33.6% above March 2021, and describes war-related disruption to production and trade.  
+**Caution:** Aggregate international price index; not a direct measure of domestic retail prices, affordability or hunger.
+
+**S66. World Bank (26 April 2022).** _Commodity Markets Outlook: Food and Energy Price Shocks from Ukraine War Could Last for Years_.  
+Source: https://www.worldbank.org/en/news/press-release/2022/04/26/food-and-energy-price-shocks-from-ukraine-war  
+**Use:** Describes the interaction of energy, natural gas, fertilizer, food commodity and trade-policy shocks; identifies risks to production and food affordability.  
+**Caution:** Press summary of the April 2022 outlook; forecasts are not realized outcomes. Treat projections as projections.
+
+**S67. FAO, IMF, World Bank Group, WFP and WTO (15 July 2022).** “Joint Statement on the Global Food Security Crisis.”  
+Source: https://www.imf.org/en/News/Articles/2022/07/15/pr22259-joint-statement-heads-fao-imf-wbg-wfp-wto-global-food-security-crisis  
+**Use:** Documents pandemic-related supply-chain disruption, interlinked food/fuel/fertilizer markets, export restrictions, constrained fiscal space and a WFP estimate of 345 million people facing acute food insecurity in 82 countries by June 2022.  
+**Caution:** Joint policy statement. The acute-food-insecurity estimate has defined coverage and is not attributable to the war alone.
+
+**S68. FAO, IMF, World Bank Group, WFP and WTO (21 September 2022).** “Second Joint Statement on the Global Food Security and Nutrition Crisis.”  
+Source: https://www.imf.org/en/News/Articles/2022/09/21/pr22313-second-joint-statement-by-the-heads-of-fao-imf-wb-wfp-and-wto-on-the-global-food-security  
+**Use:** Records persistent food, energy and fertilizer volatility, Black Sea export resumption, continuing affordability challenges and natural-gas constraints on fertilizer production.  
+**Caution:** Joint policy statement, not a causal decomposition.
+
+**S69. Kee, J., Cardell, L. & Zereyesus, Y. A. (18 September 2023).** “Global Fertilizer Market Challenged by Russia’s Invasion of Ukraine.” USDA Economic Research Service, _Amber Waves_.  
+Source: https://www.ers.usda.gov/amber-waves/2023/september/global-fertilizer-market-challenged-by-russia-s-invasion-of-ukraine  
+**Use:** Provides fertilizer price and trade-policy chronology; notes prices were already elevated in 2021, rose further after February 2022 and remained above 2021 levels in March 2023.  
+**Caution:** Includes US farm-cost examples; do not generalize them as global coefficients.
+
+**S70. UN Trade and Development (UNCTAD).** “Black Sea Initiative.”  
+Source: https://unctad.org/global-crisis/black-sea-initiative  
+**Use:** Retrospective institutional account of the Black Sea Initiative and UN–Russian Federation memorandum, export volumes and international food-price trends.  
+**Caution:** Institutional synthesis; underlying commodity, destination and counterfactual data are needed to isolate causal effects.
+
+**S71. International Monetary Fund (2023).** _Global Food Crisis Update: Recent Developments, Outlook, and IMF Engagement_.  
+Source: https://www.elibrary.imf.org/view/journals/068/2023/002/article-A001-en.xml  
+**Use:** Distinguishes international price easing by February 2023 from continued domestic food-price increases and delayed pass-through, particularly in low-income countries.  
+**Caution:** International and domestic indices differ in coverage, currency, basket and timing.
+
+**S72. Food and Agriculture Organization of the United Nations and partner agencies (2023).** _Global Report on Food Crises 2023_.  
+Source: https://www.fao.org/documents/card/en/c/cc3017en  
+**Use:** Multi-agency assessment of acute food insecurity, conflict, economic shocks and weather extremes; useful for distinguishing market-price indicators from acute food insecurity classifications.  
+**Caution:** Acute food insecurity, poverty, malnutrition and consumer-price inflation are distinct measures.
+
+## Verification note
+
+The World Bank, FAO, July and September 2022 joint statements, and USDA source were opened and checked for the cited claims. UNCTAD, IMF and GRFC source records were checked against their public institutional pages or indexed report text. Full-text extraction of underlying datasets and formal source-quality appraisal remain required before quantitative synthesis.
