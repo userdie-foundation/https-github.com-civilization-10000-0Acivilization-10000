@@ -288,3 +288,19 @@ This ledger is an initial operating structure with six substantive records linke
 ### Open methodological gate
 
 No cross-case causal weights, country rankings, resilience scores or forecasts are authorized until shared variable definitions, units, baselines, monthly coverage and source grades are harmonized. The next empirical task is a candidate-country data-coverage audit and commodity-series inventory.
+
+
+## 14. P05 dataset source discovery — S73–S80 (30 December 2026)
+
+### P05-DATA-001 — Core public data infrastructure identified; country-level coverage remains unverified
+- **Question:** P05.
+- **Finding:** Official public sources have been identified for domestic/international food prices (FAO FPMA), producer prices and food CPI (FAO), annual crop production (FAOSTAT), monthly bilateral commodity trade queries (UN Comtrade), international commodity price benchmarks (World Bank Pink Sheet), market-year commodity balances (USDA PSD), monthly exchange rates (IMF ER), and agricultural stress indicators (FAO GIEWS/ASIS).
+- **Status:** Source-discovery finding, not a completed extraction or empirical panel.
+- **Sources:** S73–S80.
+- **Critical asymmetry:** FPMA was launched in 2009; domestic market-price coverage for the 2007–2008 part of Case A must be validated separately and may be incomplete. USDA PSD is updated monthly but generally provides marketing-year observations, not monthly values.
+- **Limitations:** No country/commodity query matrix, observation counts, missingness estimates or data harmonization has yet been completed.
+- **Linked output:** P05 Data Source Inventory and Country Coverage Audit v0.1.
+
+### Open data-quality gate
+
+Do not select or rank countries until actual source queries establish monthly coverage, units, definitions, revisions, missingness and comparability across both case windows. Do not treat source update cadence as observation frequency.
