@@ -55,6 +55,7 @@ Human dignity; scientific discipline; intellectual openness; transparent uncerta
 - [P05 — Case B: 2021–2023 Food–Energy–Fertilizer Shock Reconstruction](P05_CASE_B_2021_2023_FOOD_ENERGY_FERTILIZER_SHOCK_RECONSTRUCTION.md)
 - [P05 — Comparative Evidence Matrix: 2007–2009 and 2021–2023](P05_COMPARATIVE_EVIDENCE_MATRIX_2007_2009_2021_2023.md)
 - [P05 — Data Source Inventory and Country Coverage Audit](P05_DATA_SOURCE_INVENTORY_AND_COUNTRY_COVERAGE_AUDIT.md)
+- [P05 — Country / Commodity Data Availability Screen](P05_COUNTRY_COMMODITY_DATA_AVAILABILITY_SCREEN_001.md)
 - [Research Programme 2027 — proposed](RESEARCH_PROGRAMME_2027.md)
 - [Initial Evidence Landscape — preliminary](INITIAL_EVIDENCE_LANDSCAPE.md)
 - [Foundational Charter](FOUNDATIONAL_CHARTER.md)
