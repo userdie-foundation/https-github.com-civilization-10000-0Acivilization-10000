@@ -53,6 +53,7 @@ Human dignity; scientific discipline; intellectual openness; transparent uncerta
 - [P05 — Retrodictive Food–Energy Case Study Protocol](P05_RETRODICTIVE_FOOD_ENERGY_CASE_STUDY_PROTOCOL.md)
 - [P05 — Case A: 2007–2009 Food–Energy Crisis Reconstruction](P05_CASE_A_2007_2009_FOOD_ENERGY_CRISIS_RECONSTRUCTION.md)
 - [P05 — Case B: 2021–2023 Food–Energy–Fertilizer Shock Reconstruction](P05_CASE_B_2021_2023_FOOD_ENERGY_FERTILIZER_SHOCK_RECONSTRUCTION.md)
+- [P05 — Comparative Evidence Matrix: 2007–2009 and 2021–2023](P05_COMPARATIVE_EVIDENCE_MATRIX_2007_2009_2021_2023.md)
 - [Research Programme 2027 — proposed](RESEARCH_PROGRAMME_2027.md)
 - [Initial Evidence Landscape — preliminary](INITIAL_EVIDENCE_LANDSCAPE.md)
 - [Foundational Charter](FOUNDATIONAL_CHARTER.md)
