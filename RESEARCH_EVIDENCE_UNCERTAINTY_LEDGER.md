@@ -265,3 +265,26 @@ This ledger is an initial operating structure with six substantive records linke
 4. Reconstruct Black Sea corridor and alternative-exporter volumes by commodity, month and destination.
 5. Add full-text and dataset appraisal for the IMF, UNCTAD and GRFC sources before quantitative synthesis.
 6. Do not calculate cross-case causal weights until definitions, baselines and coverage are harmonized.
+
+
+## 13. P05 comparative synthesis — 2007–2009 and 2021–2023 (30 December 2026)
+
+### P05-SYN-001 — Both historical cases show coupled food–energy–trade transmission, but are not equivalent
+- **Question:** P05.
+- **Synthesis:** The two case reconstructions identify interacting energy/input costs, trade policy, market flexibility and household vulnerability. The prominent configurations differ: low cereal stocks, harvest conditions and biofuel/feed substitution are more explicit in Case A; pandemic-era logistics, natural gas/fertilizer and Black Sea trade disruption are more explicit in Case B.
+- **Status:** Synthesis of existing preliminary case documents; not an independent empirical observation and not a causal estimate.
+- **Sources:** P05 Case A reconstruction; P05 Case B reconstruction; source records S01–S72 as cited in those documents.
+- **Limitations:** Evidence depth differs by case; absence of a pathway from one reconstruction does not establish historical absence. The two periods have different baselines, market structures and data coverage.
+- **Linked output:** P05 Comparative Evidence Matrix v0.1.
+
+### P05-SYN-002 — International price normalization and household affordability recovery must be measured separately
+- **Question:** P05.
+- **Synthesis:** Both cases require separation of international commodity prices, domestic retail prices, household purchasing power and food-security outcomes. Case B explicitly documents continued domestic price pressure after international prices eased; Case A also documents heterogeneous domestic pass-through and distributional effects.
+- **Status:** Synthesis supported by the two case source bases; country-specific timing and magnitude remain unmeasured.
+- **Sources:** Case A World Bank/FAO sources; Case B IMF 2023, September 2022 joint statement and UNCTAD records (S68, S70, S71).
+- **Limitations:** No harmonized country-month dataset assembled yet.
+- **Linked output:** P05 Comparative Evidence Matrix v0.1.
+
+### Open methodological gate
+
+No cross-case causal weights, country rankings, resilience scores or forecasts are authorized until shared variable definitions, units, baselines, monthly coverage and source grades are harmonized. The next empirical task is a candidate-country data-coverage audit and commodity-series inventory.
