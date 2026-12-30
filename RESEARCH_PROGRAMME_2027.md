@@ -1,103 +1,150 @@
 # Research Programme 2027
 
 **Initiative:** CIVILIZATION 10,000  
-**Version:** 0.1 — proposed programme  
+**Version:** 0.2 — scope-aligned proposed programme  
 **Status:** Planning proposal; no project is represented as approved, funded, staffed or active.  
-**Planning period:** January–December 2027
+**Planning period:** January–December 2027  
+**Scope authority:** `C10K-GOV-SCOPE-ALIGNMENT-001` (proposed alignment framework)
 
 ## 1. Programme objective
-Establish a credible research baseline across seven domains, identify gaps in existing scholarship, and prepare a small number of feasible pilot studies for formal review. The first year should prioritize research quality and institutional readiness over publication volume.
 
-## 2. Workstreams
+Establish a credible, interdisciplinary research baseline on the long-term futures of human civilization. The programme will map established science, contested questions, major research institutions, datasets, methodological limits and underexplored intersections across seven domains. It will develop a small number of carefully scoped candidate studies without presenting speculative futures as forecasts.
 
-### WP0 — Research governance and quality system
-**Purpose:** make the programme auditable before substantive research begins.
+The programme is not a commodity-market, food-trade or routine agricultural-economics programme.
 
-Deliverables:
-- Approved version-control and source-register conventions.
-- Project approval and status-change procedure.
-- Conflict-of-interest, correction and authorship rules.
-- Ethics and risk-screening checklist.
-- A documented route for independent methodological review.
+## 2. Research architecture
 
-**Gate:** no human-participant, clinical, sensitive-data or high-risk work before required independent authorization.
+### D1 — Human Evolution
+Biological, cognitive, cultural and social evolution; adaptation; demographic and environmental constraints; long-term human futures.
 
-### WP1 — Evidence landscape across seven domains
-**Purpose:** map established research, contested claims, major institutions, datasets and methodological limitations.
+### D2 — Artificial Intelligence and Autonomous Systems
+AI capabilities and limits; autonomy; human–AI interaction; accountability and governance; possible roles of advanced AI in future civilization.
 
-Deliverables:
-- Domain-by-domain literature maps.
-- Annotated bibliography with stable identifiers.
-- Evidence gaps and geographic/disciplinary coverage analysis.
-- Clear separation of peer-reviewed evidence, policy reports, working papers and speculative proposals.
+### D3 — Consciousness and Intelligence
+Competing theories and operational definitions; measurement and inference limits; animal, human and possible machine intelligence; unresolved questions.
 
-### WP2 — Long-horizon methods and scenario discipline
-**Purpose:** define how the initiative compares 2126, 2526, 3026 and 12026 without false precision.
+### D4 — Space and Interstellar Civilization
+Human spaceflight constraints; life support; radiation and health; planetary environments; settlement, planetary protection and long-duration/interstellar possibilities.
 
-Deliverables:
-- Scenario construction protocol.
-- Uncertainty and sensitivity template.
-- Causal-driver and cross-domain interaction map.
-- Signpost and early-warning indicator framework.
-- Guidance on communicating deep-time uncertainty.
+### D5 — Civilization Architecture and Future Societies
+Institutions, governance, cooperation, knowledge transmission, culture, social coordination, resource allocation and alternative societal models.
 
-### WP3 — Candidate pilot scoping
-The following are candidate scoping tracks, not authorized studies:
+### D6 — Biology, Technology and Human Enhancement
+Biotechnology, healthspan, human–machine integration, adaptation, enhancement and ethical, social and safety boundaries.
 
-| Candidate | Proposed focus | Initial output |
-|---|---|---|
-| P-01 | Human–AI civilizational systems | Comparative evidence map of capabilities, dependencies and governance challenges |
-| P-02 | Human evolution and technological change | Evidence map separating observed evolutionary history from future hypotheses |
-| P-03 | Consciousness and intelligence | Review of operational definitions, measurement limits and competing theories |
-| P-04 | Global catastrophic and systemic risk | Taxonomy of hazards, vulnerabilities, cascades and prevention gaps |
-| P-05 | Spacefaring civilization constraints | Evidence map of life-support, health, radiation, energy and resource constraints |
+### D7 — Humanity, Ethics and Existential Risk
+Global catastrophic and existential hazards; systemic vulnerabilities; prevention; resilience; intergenerational responsibility and preservation of future options.
 
-No pilot should move beyond scoping without a documented decision, accountable lead, resources, methods and safeguards.
+## 3. Cross-domain research themes
 
-## 3. Proposed quarterly sequence
+The following themes may connect two or more domains but do not replace the domain taxonomy:
 
-### Q1 2027 — Establish the baseline
-- Confirm the initiative's authority and document status.
-- Adopt research and source-management procedures.
-- Define search protocols, inclusion criteria and review standards.
-- Build the initial bibliography and research landscape map.
+- civilizational continuity, transformation and deep-time scenario methods;
+- human–AI co-development and governance under uncertainty;
+- preservation and transmission of knowledge across generations;
+- planetary stewardship and the conditions for long-term flourishing;
+- resilience to systemic, catastrophic and existential disruption;
+- autonomy and life-preservation capabilities under extreme global catastrophe scenarios.
 
-### Q2 2027 — Compare evidence and identify gaps
-- Review literature within each domain.
-- Identify disagreements, methodological weaknesses and underrepresented perspectives.
-- Map dependencies between domains.
-- Prepare candidate pilot protocols.
+### Bounded supporting theme: autonomous life preservation
 
-### Q3 2027 — Independent challenge and feasibility
-- Submit candidate protocols for methodological challenge.
-- Assess expertise, resources, data access, legal and ethics requirements.
-- Revise, defer or reject proposals based on evidence and feasibility.
+This theme may examine water, energy, controlled-environment food production, essential medicine, repairable manufacturing, robotics, habitat systems and durable knowledge archives as integrated life-support capabilities under severe global disruption.
 
-### Q4 2027 — Decision and publication
-- Publish a baseline landscape report if quality criteria are met.
-- Record formal decisions on any pilot proposals.
-- Publish the 2028 work plan only where governance and resources support it.
-- Archive unresolved questions and rejected assumptions.
+Food production is in scope only as a survival and life-support capability for extreme catastrophe scenarios. Routine commodity prices, international food trade, supplier lists, import/export analysis and ordinary agricultural-market monitoring are outside this programme.
 
-## 4. Programme-wide quality criteria
-Every deliverable should:
-- Cite traceable primary sources where possible.
-- Distinguish facts, interpretations, hypotheses and scenario assumptions.
-- State search dates, methods, inclusion/exclusion criteria and limitations.
-- Include conflicting evidence and minority interpretations where relevant.
-- Identify conflicts of interest and review status.
-- Avoid claims of institutional partnership or endorsement without documentary confirmation.
+## 4. Candidate scoping portfolio
 
-## 5. Decision gates
-- **Gate 1 — Scope:** Is the question precise, relevant and answerable?
-- **Gate 2 — Evidence:** Is there a defensible evidence base and a clear gap?
-- **Gate 3 — Method:** Can the chosen method answer the question without false precision?
-- **Gate 4 — Ethics and safety:** Are foreseeable harms and required authorizations addressed?
-- **Gate 5 — Capacity:** Are qualified people, resources and data access confirmed?
-- **Gate 6 — Approval:** Has the authorized governance process approved the work?
+These are research questions for desk-based scoping, not authorized studies:
 
-## 6. Success measures
-Use quality-based measures rather than volume targets: completeness of source provenance; reproducibility of search and synthesis; transparent treatment of uncertainty; independent review coverage; documented correction and revision; geographic and disciplinary breadth; and proportion of projects with verified approval and ownership.
+| Candidate | Primary domain(s) | Scoping question | Initial output |
+|---|---|---|---|
+| C10K-R01 | D2, D5, D7 | Under what conditions can human oversight and accountability remain meaningful as AI systems become more capable and autonomous? | Comparative evidence and governance map |
+| C10K-R02 | D1, D6 | What is known, unknown and methodologically contested about biological and cognitive human evolution over long horizons? | Evidence map separating observed evolution from projections |
+| C10K-R03 | D3, D2 | Which consciousness and intelligence claims are operationally testable, and where do current theories remain underdetermined? | Theory, definition and measurement review |
+| C10K-R04 | D7, cross-domain | How do systemic dependencies, cascading failures and recovery capacity shape catastrophic risk to civilization? | Hazard and dependency framework |
+| C10K-R05 | D4, D6, D7 | What physical, biological, ecological and engineering constraints bound long-duration human activity beyond Earth? | Spacefaring constraints evidence map |
+| C10K-R06 | D5, D1, D2 | Which institutional and social coordination models may support human dignity, cooperation and continuity under deep technological change? | Comparative institutional research map |
+| C10K-R07 | D7, D4, D5 | What minimum coupled capabilities would be required to preserve human life and essential knowledge during an extreme global infrastructure collapse? | Requirements and constraints map; no feasibility claim absent evidence |
 
-## 7. Dependencies and constraints
-The programme depends on confirmed governance, qualified contributors, sustainable resources, lawful data access and independent review capacity. Until those conditions exist, activities should remain documentary scoping and desk research using public sources. Dates are planning assumptions, not commitments or evidence of completed work.
+No candidate should move beyond scoping without a documented decision, accountable lead, resources, methods, safeguards and approval.
+
+## 5. Work packages for 2027
+
+### WP0 — Governance and research quality
+- Adopt source, versioning, correction and authorship conventions.
+- Define project status labels and approval authority.
+- Maintain ethics, safety and conflict-of-interest screening.
+- Separate research domains, candidate IDs and legacy document labels.
+
+### WP1 — International scientific landscape
+- Map major research schools, institutions, programmes and datasets across D1–D7.
+- Identify leading questions, disagreements and underrepresented regions or disciplines.
+- Record primary sources and distinguish institutional descriptions from evidence of research findings.
+- Avoid implying partnerships or endorsements without confirmation.
+
+### WP2 — Long-horizon methods
+- Define scenario construction for 2126, 2526, 3026 and 12026.
+- Develop uncertainty, sensitivity and causal-driver templates.
+- Distinguish extrapolation, conditional scenarios and speculative possibilities.
+- Establish signposts without false precision.
+
+### WP3 — Candidate research scoping
+- Prepare reproducible search strategies and evidence maps for candidate questions.
+- Identify methods, data, expertise, limitations and independent review needs.
+- Recommend advance, revise, defer or reject decisions with explicit rationale.
+
+### WP4 — Civilizational resilience and extreme-contingency systems
+- Build a high-level taxonomy of catastrophic threats and civilizational dependencies.
+- Where relevant, map coupled life-support requirements for water, energy, food, medicine, repair, habitat and knowledge preservation.
+- Keep the work at requirements/evidence level until engineering feasibility, safety and resource constraints can be independently assessed.
+- Exclude routine trade, supplier and commodity-market work.
+
+## 6. Proposed quarterly sequence
+
+**Q1 2027 — Scope and baseline**
+- Confirm document status and governance route.
+- Establish domain and candidate identifiers.
+- Define search protocols, evidence grades and source register.
+- Start international landscape mapping across all seven domains.
+
+**Q2 2027 — Evidence and gaps**
+- Review literature and institutional research programmes.
+- Identify conflicting findings, methodological weaknesses and geographic/disciplinary gaps.
+- Develop cross-domain maps and long-horizon methods.
+
+**Q3 2027 — Challenge and feasibility**
+- Submit candidate scopes to independent methodological challenge where available.
+- Assess expertise, data access, safety, ethics and resource requirements.
+- Revise, defer or reject candidate projects.
+
+**Q4 2027 — Decisions and publication**
+- Publish a baseline landscape report only if quality criteria are met.
+- Record formal decisions on candidate studies.
+- Prepare a 2028 plan only where governance and resources support it.
+- Preserve unresolved questions and rejected assumptions.
+
+## 7. Quality criteria and decision gates
+
+Every deliverable must cite traceable sources, state search dates and methods, disclose limitations, include relevant counter-evidence, distinguish facts from hypotheses and identify review status.
+
+Decision gates:
+1. **Scope:** Is the question relevant to the civilizational mission and sufficiently precise?
+2. **Evidence:** Is there a defensible evidence base and a clearly stated gap?
+3. **Method:** Can the method answer the question without false precision?
+4. **Ethics and safety:** Are foreseeable harms and required authorizations addressed?
+5. **Capacity:** Are qualified contributors, resources and lawful data access confirmed?
+6. **Approval:** Has the authorized governance process approved the work?
+
+## 8. Exclusions and scope control
+
+Do not initiate or expand work whose primary purpose is routine commodity intelligence, food-price tracking, supplier screening, commercial procurement, import/export analysis or agricultural-market coverage. Such work is outside CIVILIZATION 10,000 unless a distinct, evidence-based question is justified within extreme-catastrophe life preservation or broader civilizational resilience.
+
+Existing P05 food/commodity case files are retained as legacy repository records. Their presence does not make them approved core work. The historical P05 label is ambiguous across repository materials; new work must use the C10K-Rxx identifiers above and clearly state its domain.
+
+## 9. Success measures
+
+Assess quality, not document volume: source traceability; reproducibility; evidence appraisal; transparent uncertainty; breadth across domains and geographies; independent challenge; documented corrections; and verified approval and ownership.
+
+## 10. Dependencies and status
+
+The programme depends on documented governance, qualified contributors, sustainable resources, lawful data access and independent review capacity. Until these conditions exist, work remains documentary scoping and desk research using public sources. Dates are planning assumptions, not commitments or evidence of completed work.

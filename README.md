@@ -29,10 +29,16 @@ Baseline year: 2026. These are analytical reference points, not forecasts.
 6. Biology, Technology and Human Enhancement
 7. Humanity, Ethics and Existential Risk
 
+## Scope and programme alignment
+The initiative's primary mission is long-horizon civilizational research. Autonomous life-preservation systems under extreme global catastrophe are a supporting cross-domain theme, not the central mission. Food production is relevant only as a life-support capability in such extreme scenarios; routine commodity markets, food trade, supplier intelligence and agricultural-market analysis are outside the core scope.
+
+See [Strategic Scope and Research Alignment](C10K_STRATEGIC_SCOPE_AND_RESEARCH_ALIGNMENT.md) for the scope hierarchy, inclusion/exclusion criteria and treatment of legacy material.
+
 ## Foundational principles
 Human dignity; scientific discipline; intellectual openness; transparent uncertainty; plural futures; intergenerational and ecological responsibility; responsible innovation; transparency and correction.
 
 ## Repository documents
+- [Strategic Scope and Research Alignment](C10K_STRATEGIC_SCOPE_AND_RESEARCH_ALIGNMENT.md)
 - [Integrated Research Framework](CIVILIZATION_10000_RESEARCH_FRAMEWORK.md)
 - [Global Scientific Knowledge Map — seven domains](GLOBAL_SCIENTIFIC_KNOWLEDGE_MAP.md)
 - [International Research Landscape — Initial Mapping](INTERNATIONAL_RESEARCH_LANDSCAPE.md)
@@ -50,13 +56,7 @@ Human dignity; scientific discipline; intellectual openness; transparent uncerta
 - [P05 — Critical Systems Dependency Map](P05_CRITICAL_SYSTEMS_DEPENDENCY_MAP.md)
 - [Research Evidence & Uncertainty Ledger](RESEARCH_EVIDENCE_UNCERTAINTY_LEDGER.md)
 - [P01/P05 — Publisher Source Passage Verification](P01_P05_SOURCE_PASSAGE_VERIFICATION.md)
-- [P05 — Retrodictive Food–Energy Case Study Protocol](P05_RETRODICTIVE_FOOD_ENERGY_CASE_STUDY_PROTOCOL.md)
-- [P05 — Case A: 2007–2009 Food–Energy Crisis Reconstruction](P05_CASE_A_2007_2009_FOOD_ENERGY_CRISIS_RECONSTRUCTION.md)
-- [P05 — Case B: 2021–2023 Food–Energy–Fertilizer Shock Reconstruction](P05_CASE_B_2021_2023_FOOD_ENERGY_FERTILIZER_SHOCK_RECONSTRUCTION.md)
-- [P05 — Comparative Evidence Matrix: 2007–2009 and 2021–2023](P05_COMPARATIVE_EVIDENCE_MATRIX_2007_2009_2021_2023.md)
-- [P05 — Data Source Inventory and Country Coverage Audit](P05_DATA_SOURCE_INVENTORY_AND_COUNTRY_COVERAGE_AUDIT.md)
-- [P05 — Country / Commodity Data Availability Screen](P05_COUNTRY_COMMODITY_DATA_AVAILABILITY_SCREEN_001.md)
-- [Research Programme 2027 — proposed](RESEARCH_PROGRAMME_2027.md)
+- [Research Programme 2027 — scope-aligned proposal](RESEARCH_PROGRAMME_2027.md)
 - [Initial Evidence Landscape — preliminary](INITIAL_EVIDENCE_LANDSCAPE.md)
 - [Foundational Charter](FOUNDATIONAL_CHARTER.md)
 - [Research Architecture](RESEARCH_ARCHITECTURE.md)
@@ -65,6 +65,17 @@ Human dignity; scientific discipline; intellectual openness; transparent uncerta
 - [Roadmap 2027–2030 — proposed](ROADMAP_2027_2030.md)
 - [Research Register — candidate projects](RESEARCH_REGISTER.md)
 - [Risk and Ethics Framework](RISK_AND_ETHICS.md)
+
+### Legacy applied case material
+The following P05 food/commodity documents remain in the repository as historical records, not as the defining or approved core programme:
+- P05 — Retrodictive Food–Energy Case Study Protocol
+- P05 — Case A: 2007–2009 Food–Energy Crisis Reconstruction
+- P05 — Case B: 2021–2023 Food–Energy–Fertilizer Shock Reconstruction
+- P05 — Comparative Evidence Matrix: 2007–2009 and 2021–2023
+- P05 — Data Source Inventory and Country Coverage Audit
+- P05 — Country / Commodity Data Availability Screen
+
+Further commodity-market or routine food-trade expansion is outside the initiative's core scope. Any future food-system research must be justified as extreme-catastrophe life support or as a clearly defined civilizational-resilience question.
 
 ## Independence and status
 CIVILIZATION 10,000 is a standalone initiative and is maintained separately from other projects. This repository does not imply formal legal incorporation, institutional endorsement, confirmed partnerships, appointed experts or approved research programmes. Candidate projects and governance arrangements remain proposed until their approval is documented.
