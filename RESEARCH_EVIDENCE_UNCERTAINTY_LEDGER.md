@@ -304,3 +304,16 @@ No cross-case causal weights, country rankings, resilience scores or forecasts a
 ### Open data-quality gate
 
 Do not select or rank countries until actual source queries establish monthly coverage, units, definitions, revisions, missingness and comparability across both case windows. Do not treat source update cadence as observation frequency.
+
+
+## 15. P05 country / commodity availability screen — 30 December 2026
+
+### P05-DATA-002 — Dataset-level coverage and named FPMA national tools verified; series-level country coverage remains open
+- **Question:** P05.
+- **Finding:** Official FAO pages report more than 2,900 monthly domestic retail/wholesale food-price series across 126 countries in FPMA (as of January 2024), and list national FPMA tools for Costa Rica, El Salvador, Guatemala, Kyrgyzstan, Tajikistan, Uzbekistan, Yemen and Zimbabwe. FAOSTAT catalogue metadata confirms annual crop production coverage for 1961–2024, with production in tonnes, harvested area in hectares and yield in hg/ha. FAO Prices describes monthly/annual producer-price and CPI families. IMF ER metadata confirms annual, monthly and quarterly exchange-rate frequency. The World Bank Commodity Markets page lists monthly and annual commodity-price workbooks.
+- **Status:** Publisher-metadata and named-tool availability verified; no country × commodity observation series has yet been counted or validated.
+- **Sources:** S73–S80; official pages checked 30 December 2026: FAO FPMA, FAO GIEWS Data & Tools, FAO Prices, FAOSTAT catalogue, IMF ER, World Bank Commodity Markets.
+- **Critical limitations:** FPMA began in March 2009, creating a likely asymmetry for domestic market-price evidence in 2007–2008. The eight listed national tools do not prove the presence or continuity of any specific staple series. IMF/Comtrade/Pink Sheet series-level coverage and units remain to be extracted. USDA PSD update frequency is not monthly observation frequency.
+- **Method note:** UN Comtrade preview endpoint could not be inspected through the available public retrieval interface in this pass; no observation counts or country-product availability claims are made.
+- **Linked output:** P05 Country / Commodity Data Availability Screen v0.1.
+- **Decision:** No country selected or ranked. The next gate is actual series-level extraction and coverage counts.
