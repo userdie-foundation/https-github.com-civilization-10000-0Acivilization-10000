@@ -213,3 +213,55 @@ This ledger is an initial operating structure with six substantive records linke
 4. Add alternative and counter-evidence on the financialization/speculation debate.
 5. Separate hunger, poverty, malnutrition, food availability and household access measures in all future comparisons.
 6. Complete full-text passage extraction for the IMF and UN sources before using them for detailed claims.
+
+
+## 11. P05 Case B — 2021–2023 food–energy–fertilizer shock (30 December 2026)
+
+### P05-E009 — The 2021–2022 escalation had pre-existing pandemic and input-market conditions
+- **Question:** P05.
+- **Claim:** Food and fertilizer market pressures were already present before February 2022; pandemic-era supply-chain disruption and higher energy/input costs formed part of the pre-escalation context.
+- **Status:** S — supported as a documented pre-existing condition.
+- **Sources:** S67 — FAO/IMF/WBG/WFP/WTO joint statement (15 July 2022); S69 — USDA ERS (18 September 2023); S66 — World Bank (26 April 2022).
+- **Evidence locator:** S69, opening paragraphs reporting fertilizer prices in August 2021 and pandemic-related production and transport bottlenecks; S67, overview of pandemic-related supply-chain disruption.
+- **Scope:** International food and fertilizer markets, 2020–2022; fertilizer evidence is product-specific.
+- **Limitations:** Does not quantify the independent causal contribution of pandemic restrictions, energy prices or freight conditions.
+- **Linked output:** P05 Case B reconstruction.
+
+### P05-E010 — Energy and natural gas were material fertilizer-market transmission channels
+- **Question:** P05.
+- **Claim:** Higher energy and natural-gas prices contributed to fertilizer cost pressure, while fertilizer price and availability changes created potential downstream risks for agricultural production.
+- **Status:** S — supported as a transmission mechanism; crop- and country-level yield effects remain unquantified here.
+- **Sources:** S66 — World Bank (2022); S68 — joint statement (21 September 2022); S69 — USDA ERS (2023).
+- **Evidence locator:** S66, lines describing natural gas raising fertilizer prices and fertilizer prices pressuring agricultural prices; S68, fertilizer producer shutdowns associated with high natural-gas prices; S69, fertilizer price and farmer-response sections.
+- **Scope:** Fertilizer markets and agricultural input exposure, 2021–2023.
+- **Limitations:** Nitrogen, phosphate and potash are distinct products; no universal input-to-yield coefficient is inferred.
+- **Linked output:** P05 Case B reconstruction; P05 critical systems dependency map.
+
+### P05-E011 — Export restrictions were a documented international market-amplification risk in 2022
+- **Question:** P05.
+- **Claim:** The five-institution joint statement reported export restrictions affecting more than 8 percent of global food trade and explicitly warned that trade restrictions can raise food prices.
+- **Status:** S — supported as an aggregate institutional report and policy-risk mechanism.
+- **Sources:** S67 — FAO/IMF/WBG/WFP/WTO joint statement (15 July 2022); S68 — second joint statement (21 September 2022); S70 — UNCTAD Black Sea Initiative page.
+- **Evidence locator:** S67, overview and trade facilitation section; S68, trade policy recommendations.
+- **Scope:** Global food trade measures in 2022.
+- **Limitations:** Aggregate coverage does not identify the marginal price effect of each measure. Country-product implementation and trade-flow data are required for causal estimates.
+- **Linked output:** P05 Case B reconstruction; future commodity-country-policy matrix.
+
+### P05-E012 — International price easing did not imply immediate domestic affordability recovery
+- **Question:** P05.
+- **Claim:** International food prices eased from 2022 peaks, while domestic food prices continued to rise in many regions into 2023, consistent with delayed and heterogeneous pass-through.
+- **Status:** S — supported at the multi-region institutional reporting level.
+- **Sources:** S71 — IMF (2023); S68 — joint statement (21 September 2022); S70 — UNCTAD Black Sea Initiative page.
+- **Evidence locator:** S71, summary of global prices by February 2023 and continuing domestic food-price increases; S68, statement that food remained beyond reach despite easing global prices.
+- **Scope:** International and domestic food-price trends, 2022–2023.
+- **Limitations:** Does not identify the country-specific contribution of exchange rates, retail distribution, wages, tariffs, subsidies or local production costs.
+- **Linked output:** P05 Case B reconstruction.
+
+## 12. Updated open evidence gaps
+
+1. Harmonize monthly commodity, fertilizer, energy, freight and exchange-rate series across Case A and Case B.
+2. Build a country-product-policy matrix and test announced restrictions against actual trade flows.
+3. Distinguish global price indices, domestic consumer prices, food affordability and acute food insecurity.
+4. Reconstruct Black Sea corridor and alternative-exporter volumes by commodity, month and destination.
+5. Add full-text and dataset appraisal for the IMF, UNCTAD and GRFC sources before quantitative synthesis.
+6. Do not calculate cross-case causal weights until definitions, baselines and coverage are harmonized.
