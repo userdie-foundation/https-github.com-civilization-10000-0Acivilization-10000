@@ -491,3 +491,51 @@ Source: https://www.fao.org/documents/card/en/c/cc3017en
 ## Verification note
 
 The World Bank, FAO, July and September 2022 joint statements, and USDA source were opened and checked for the cited claims. UNCTAD, IMF and GRFC source records were checked against their public institutional pages or indexed report text. Full-text extraction of underlying datasets and formal source-quality appraisal remain required before quantitative synthesis.
+
+
+## P05 public dataset source additions — 30 December 2026
+
+**S73. FAO GIEWS.** Food Price Monitoring and Analysis (FPMA) Tool.  
+Source: https://www.fao.org/giews/food-prices/price-tool/en/  
+Supporting overview: https://www.fao.org/giews/data-tools/en  
+**Use:** Domestic wholesale/retail and international food-price series. FAO describes more than 2,900 monthly domestic retail/wholesale series across 126 countries and weekly/monthly prices for 90 internationally traded foods (January 2024 overview). FPMA was launched in 2009.  
+**Caution:** Coverage is uneven by country, market and commodity. Do not assume equivalent domestic price observations for the 2007–2008 part of Case A.
+
+**S74. FAO.** Prices portal.  
+Source: https://www.fao.org/prices/en/  
+**Use:** Clarifies separate FAO price products: international prices/FFPI, domestic producer prices, consumer food CPI, and FPMA wholesale/retail series. The portal describes monthly and annual producer-price data for 193 countries and monthly CPI data for 204 countries.  
+**Caution:** Different price stages and indices are not interchangeable; verify each series definition, base year and continuity.
+
+**S75. FAOSTAT.** Crop production, yield and harvested area (Global, National — Annual).  
+Source: https://data.fao.org/catalog/iso/d24a448b-3b62-4c09-8c1d-4a39bb599876  
+**Use:** Dataset metadata reports annual coverage from 1961 to 2024 and a December 2025 revision; supports long-run national production, yield and area context.  
+**Caution:** Annual data do not provide monthly crop output; source estimates and revisions must be retained.
+
+**S76. United Nations Statistics Division.** UN Comtrade API documentation.  
+Source: https://comtrade.un.org/en/api-docs  
+**Use:** Official API supports annual and monthly commodity trade queries; monthly period format is YYYYMM. Public preview has a limited selection and result cap.  
+**Caution:** Actual reporter/product/month availability must be queried. Classification revisions, re-exports, mirror data, quantities and reporting lags require explicit flags.
+
+**S77. World Bank Prospects Group.** Commodity Markets / Commodity Price Data (Pink Sheet).  
+Source: https://www.worldbank.org/en/research/commodity-markets  
+**Use:** Official page provides monthly and annual historical commodity price workbooks and commodity descriptions.  
+**Caution:** Series-specific quotation, unit, benchmark, revisions and discontinuities must be checked; international benchmarks are not domestic retail prices.
+
+**S78. USDA Foreign Agricultural Service.** Production, Supply and Distribution (PSD) Online and PSD Data API.  
+Sources: https://apps.fas.usda.gov/psdonline/app/index.html ; https://apps.fas.usda.gov/opendatawebv2/  
+**Use:** Official country-level production, supply, import, export, consumption and stock estimates/forecasts for selected commodities; USDA describes monthly review/update and long historical coverage for many commodities.  
+**Caution:** Monthly release/update frequency does not mean monthly observations; values are generally organized by marketing year and are revised estimates/forecasts.
+
+**S79. International Monetary Fund.** Exchange Rates (ER) dataset.  
+Source: https://data.imf.org/Datasets/ER  
+**Use:** Historical exchange rates with annual, monthly and quarterly frequency and period-average/end-period series.  
+**Caution:** Country notes and official versus market/parallel rate distinctions matter; exchange rates are not a direct household purchasing-power measure.
+
+**S80. FAO GIEWS.** Data tools and Agricultural Stress Index System (ASIS).  
+Source: https://www.fao.org/giews/data-tools/en  
+**Use:** Rainfall, NDVI and Agricultural Stress Index indicators for agricultural dry-spell and drought stress context.  
+**Caution:** Remote-sensing stress indicators are not direct yield-loss observations or causal attribution; crop calendar and ground validation are required.
+
+## Dataset inventory verification note
+
+Official institutional landing pages and API documentation were reviewed for dataset purpose, stated frequency and known coverage. This is source discovery, not a completed API extraction or country-level availability audit. No country/commodity coverage claim should be made until the exact series query is run and its returned observations are recorded.
