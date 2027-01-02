@@ -15,6 +15,8 @@ REQUIRED_FILES = [
     "D3_AI_CONSCIOUSNESS_INDICATOR_AUDIT_2027-01-02.md",
     "C10K_DEEP_TIME_CIVILIZATION_SCENARIO_METHOD_2027-01-02.md",
     "RESEARCH_PROGRAMME_2027.md",
+    "EXPANDED_INTERNATIONAL_RESEARCH_LANDSCAPE_SOURCE_MAP_2027-01-02.md",
+    "C10K_SOURCE_LEVEL_EVIDENCE_DOSSIERS_R02_R03_R05_2027-01-02.md",
 ]
 REQUIRED_METADATA = ("**Document ID:**", "**Version:**", "**Status:**")
 errors = []
@@ -26,7 +28,7 @@ if not README.exists():
     fail("README.md is missing")
 else:
     readme = README.read_text(encoding="utf-8")
-    for name in REQUIRED_FILES[:3]:
+    for name in REQUIRED_FILES:
         if f"]({name})" not in readme:
             fail(f"README.md does not index {name}")
 

@@ -3,7 +3,7 @@
 **Document ID:** C10K-PROGRAMME-2027-001  
 
 **Initiative:** CIVILIZATION 10,000  
-**Version:** 0.3 — source-mapped proposed programme  
+**Version:** 0.4 — source-mapped programme with first evidence extraction  
 **Status:** Planning proposal; no project is represented as approved, funded, staffed or active.  
 **Planning period:** January–December 2027  
 **Scope authority:** `C10K-GOV-SCOPE-ALIGNMENT-001` (proposed alignment framework)
@@ -181,3 +181,23 @@ The map explicitly distinguishes institutional self-description from peer-review
 5. Preserve candidate and desk-research status until formal approval, capacity and independent review are documented.
 
 This update changes the proposed programme's evidence-scoping detail only. It does not approve, fund, staff or activate any candidate study.
+
+
+## 13. First source-level evidence extraction — R02, R03 and R05 (2 January 2027)
+
+A first structured evidence dossier is now recorded in `C10K_SOURCE_LEVEL_EVIDENCE_DOSSIERS_R02_R03_R05_2027-01-02.md`. It extracts selected publication and institutional anchors for:
+
+- **C10K-R02:** ancient southern African genomes; a 15,836-person West Eurasian ancient-DNA time series; and a structured-coalescent model of deep ancestral population structure.
+- **C10K-R03:** preregistered adversarial testing of IIT and GNWT; covert physiological measures; and AI-assisted mechanistic modelling in disorders of consciousness.
+- **C10K-R05:** NASA Precision Health and its BPS roadmap; astroimmunology; systematic review evidence on human brain changes under microgravity; and cardiovascular/neural-system review evidence.
+
+The dossier separates peer-reviewed empirical studies, systematic reviews, narrative reviews and institutional programme descriptions. It records the research object, method, result, inference boundary, limitations, provisional claim status and a next discriminating test for each evidence record.
+
+**Key methodological conclusions:**
+1. Ancient-DNA results support more detailed population-history inference, but do not justify linear or deterministic accounts of human origins; geographic and preservation bias remain substantial.
+2. Consciousness theories can be tested through preregistered divergent predictions, but selected neural findings do not settle phenomenal consciousness. Clinical AI classification of human brain states is not evidence of AI consciousness.
+3. Spaceflight-related physiological changes are well enough documented to establish multi-system risk research as necessary; available human cohorts and analogues do not establish safety for long-duration deep-space settlement.
+
+This is a first extraction of selected anchors, not a systematic review or complete global evidence base. The next work is to expand region-balanced coverage, replicate and compare models, and create a source log with reproducible search and inclusion criteria.
+
+**Programme status:** This update advances desk-research preparation only. It does not authorize, fund, staff or activate C10K-R02, R03 or R05.
