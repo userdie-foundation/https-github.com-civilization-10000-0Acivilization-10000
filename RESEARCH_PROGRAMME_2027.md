@@ -148,3 +148,13 @@ Assess quality, not document volume: source traceability; reproducibility; evide
 ## 10. Dependencies and status
 
 The programme depends on documented governance, qualified contributors, sustainable resources, lawful data access and independent review capacity. Until these conditions exist, work remains documentary scoping and desk research using public sources. Dates are planning assumptions, not commitments or evidence of completed work.
+
+## 11. Current desk-research method artifacts (2 January 2027)
+
+The following documents have been prepared on a research branch as proposed methods and evidence-scoping outputs; they are not evidence of an approved, funded or staffed study:
+
+- `D3_PRIMARY_THEORY_PREDICTION_REGISTER_2027-01-02.md` — theory-level predictions, candidate discriminators, falsification conditions and an evidence-status vocabulary.
+- `D3_AI_CONSCIOUSNESS_INDICATOR_AUDIT_2027-01-02.md` — theory-derived AI indicator families, anti-gaming controls, system-boundary sensitivity and confidence-update safeguards.
+- `C10K_DEEP_TIME_CIVILIZATION_SCENARIO_METHOD_2027-01-02.md` — a four-horizon scenario method connecting D1–D7 while separating established facts, mechanisms, hypotheses, assumptions and speculation.
+
+These artifacts operationalize candidate C10K-R03 and WP2/WP3. They require source-level extraction, independent methodological challenge and governance review before any formal study status is assigned.
