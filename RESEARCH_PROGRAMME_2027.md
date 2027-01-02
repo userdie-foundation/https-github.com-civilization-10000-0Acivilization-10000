@@ -3,7 +3,7 @@
 **Document ID:** C10K-PROGRAMME-2027-001  
 
 **Initiative:** CIVILIZATION 10,000  
-**Version:** 0.6 — HUMAN ORIGINS ATLAS framework and evidence protocol  
+**Version:** 0.7 — African origins site-time evidence register  
 **Status:** Planning proposal; no project is represented as approved, funded, staffed or active.  
 **Planning period:** January–December 2027  
 **Scope authority:** `C10K-GOV-SCOPE-ALIGNMENT-001` (proposed alignment framework)
@@ -225,3 +225,12 @@ It defines six evidence streams (fossil/palaeoanthropology, archaeology/material
 The framework explicitly separates species origins from hominin lineage history, anatomical traits from behavioural complexity, genetic ancestry from cultural/linguistic identity, and model-based inference from direct observation. It requires community consultation and CARE-aligned Indigenous data governance where relevant.
 
 This is a desk-research framework and selected-source baseline, not a systematic review, comprehensive atlas, approved field study or institutional partnership. It does not authorize sampling, participant recruitment, data acquisition or external representation. Next work is source-by-source verification of African and Southwest Asian fossil/archaeological sequences and a site/time coverage matrix.
+
+
+## 16. C10K-R02 African origins site–time evidence register (2 January 2027)
+
+The document `C10K_R02_AFRICAN_ORIGINS_SITE_TIME_EVIDENCE_REGISTER_2027-01-02.md` adds a first source-checked register of selected African and Southwest Asian fossil and archaeological contexts: Jebel Irhoud, Omo Kibish, Herto, Florisbad, Pinnacle Point 13B, Blombos Cave, Sibudu Cave, Misliya Cave, and Skhul/Qafzeh.
+
+The register records evidence type, chronology, dating material and method, primary sources, critical qualifications, limits of inference and a first site–time coverage matrix. It explicitly preserves the revised minimum-age constraint for Omo I, the published challenge to the Herto lower age boundary, the contested association at Florisbad, and the distinction between archaeological occupation sequences and fossil evidence.
+
+The work remains a selected-source desk-research register. Some entries require specimen- or phase-level extraction, and geographic coverage remains uneven. It is not an exhaustive catalogue, systematic review, final model comparison or approved field study. The next stage is to expand Central/West African, North African, Arabian and inland southern African coverage, then submit the evidence map and competing models to independent methodological challenge.
