@@ -3,7 +3,7 @@
 **Document ID:** C10K-PROGRAMME-2027-001  
 
 **Initiative:** CIVILIZATION 10,000  
-**Version:** 0.4 — source-mapped programme with first evidence extraction  
+**Version:** 0.5 — global evidence coverage and cross-domain translation matrix  
 **Status:** Planning proposal; no project is represented as approved, funded, staffed or active.  
 **Planning period:** January–December 2027  
 **Scope authority:** `C10K-GOV-SCOPE-ALIGNMENT-001` (proposed alignment framework)
@@ -201,3 +201,16 @@ The dossier separates peer-reviewed empirical studies, systematic reviews, narra
 This is a first extraction of selected anchors, not a systematic review or complete global evidence base. The next work is to expand region-balanced coverage, replicate and compare models, and create a source log with reproducible search and inclusion criteria.
 
 **Programme status:** This update advances desk-research preparation only. It does not authorize, fund, staff or activate C10K-R02, R03 or R05.
+
+
+## 14. Global evidence coverage and cross-domain translation matrix (2 January 2027)
+
+The new document `C10K_GLOBAL_EVIDENCE_COVERAGE_AND_TRANSLATION_MATRIX_2027-01-02.md` advances three candidate workstreams:
+
+- **C10K-R02 / D1:** region-balanced ancient-genome and fossil evidence anchors spanning North and Southern Africa, East/Southeast Asia, South Asia, Indigenous Americas, Oceania and West Eurasia; explicit coverage gaps, sampling limitations and data-governance safeguards.
+- **C10K-R03 / D3:** a construct-to-measurement ontology separating wakefulness, arousal, access, phenomenal experience, content, reportability, metacognition, self-representation and intelligence; subject-class and system-boundary requirements.
+- **C10K-R05 / D4:** an evidence-transfer matrix separating human flight, ground analogues, animal models, cell/organ-on-chip studies, engineering simulations and institutional roadmaps; explicit transfer barriers for lunar, Mars and deep-space scenarios.
+
+The matrix adds a reproducibility statement and preserves its status as a targeted desk-research synthesis. It is not a systematic review, global census, scientific consensus or approved study. The regional literature remains incomplete, and the next step is multilingual source expansion, primary-paper verification, counter-evidence extraction and independent methodological challenge.
+
+This update advances proposed WP1/WP3 scoping only. It does not approve, fund, staff or activate C10K-R02, R03 or R05.
