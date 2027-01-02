@@ -1,5 +1,7 @@
 # Research Programme 2027
 
+**Document ID:** C10K-PROGRAMME-2027-001  
+
 **Initiative:** CIVILIZATION 10,000  
 **Version:** 0.2 — scope-aligned proposed programme  
 **Status:** Planning proposal; no project is represented as approved, funded, staffed or active.  
