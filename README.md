@@ -57,6 +57,7 @@ Human dignity; scientific discipline; intellectual openness; transparent uncerta
 - [P05 — Critical Systems Dependency Map](P05_CRITICAL_SYSTEMS_DEPENDENCY_MAP.md)
 - [Research Evidence & Uncertainty Ledger](RESEARCH_EVIDENCE_UNCERTAINTY_LEDGER.md)
 - [P01/P05 — Publisher Source Passage Verification](P01_P05_SOURCE_PASSAGE_VERIFICATION.md)
+- [D3 — Consciousness Theory and AI Indicators Review (2 January 2027)](D3_CONSCIOUSNESS_THEORY_AND_AI_INDICATORS_REVIEW_2027-01-02.md)
 - [D3 — Primary Theory Prediction and Falsification Register (2 January 2027)](D3_PRIMARY_THEORY_PREDICTION_REGISTER_2027-01-02.md)
 - [D3/D2 — AI Consciousness Indicator Audit and Anti-Gaming Framework (2 January 2027)](D3_AI_CONSCIOUSNESS_INDICATOR_AUDIT_2027-01-02.md)
 - [CIVILIZATION 10,000 — Deep-Time Scenario and Civilizational Continuity Method (2 January 2027)](C10K_DEEP_TIME_CIVILIZATION_SCENARIO_METHOD_2027-01-02.md)
