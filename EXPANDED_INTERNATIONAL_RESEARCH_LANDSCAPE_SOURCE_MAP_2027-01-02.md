@@ -227,4 +227,6 @@ A source is not “verified” merely because its URL resolves. Bibliographic id
 
 ---
 
+**Related evidence dossier:** The first claim-level extraction for C10K-R02, R03 and R05 is recorded in [C10K Source-Level Evidence Dossiers](C10K_SOURCE_LEVEL_EVIDENCE_DOSSIERS_R02_R03_R05_2027-01-02.md). It records methods, research objects, inference boundaries, limitations and next tests.
+
 **Integrity statement:** This document records a bounded public-source scan and a proposed research agenda. It does not establish institutional partnerships, endorsement, access, appointments, funding, approved projects or a complete global inventory. Findings and source classifications must be revisited during formal review.
