@@ -107,7 +107,7 @@ The evidence supports a plural, regionally structured and dynamically connected 
 - **Limitations / bias checks:** Visual perception is a restricted operational domain; no experiment can exhaust phenomenological richness; intracranial electrode coverage is clinically determined and spatially uneven; the authors identify residual task-engagement and measurement limitations. Some findings are modality-dependent or inconclusive.
 - **Provisional claim status:** Strong evidence that selected predictions of both theories require refinement; the broader theoretical dispute remains contested.
 - **C10K next test:** Replicate across sensory modalities, states and populations; predefine cross-modal evidence integration; include theory-neutral constructs and competing explanatory models.
-- **Sources:** https://www.nature.com/articles/s41586-025-08888-1 ; https://pubmed.ncbi.nlm.nih.gov/ (article indexed by DOI above)
+- **Sources:** https://www.nature.com/articles/s41586-025-08888-1 ; https://doi.org/10.1038/s41586-025-08888-1
 
 #### E-R03-02 — Covert physiological measures of consciousness
 
