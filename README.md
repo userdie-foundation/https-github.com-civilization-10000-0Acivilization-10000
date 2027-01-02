@@ -47,6 +47,7 @@ Human dignity; scientific discipline; intellectual openness; transparent uncerta
 - [Expanded International Research Landscape — Source-Verified Domain Map (2 January 2027)](EXPANDED_INTERNATIONAL_RESEARCH_LANDSCAPE_SOURCE_MAP_2027-01-02.md)
 - [Source-Level Evidence Dossiers — R02, R03 and R05 (2 January 2027)](C10K_SOURCE_LEVEL_EVIDENCE_DOSSIERS_R02_R03_R05_2027-01-02.md)
 - [Global Evidence Coverage and Cross-Domain Translation Matrix — R02, R03 and R05 (2 January 2027)](C10K_GLOBAL_EVIDENCE_COVERAGE_AND_TRANSLATION_MATRIX_2027-01-02.md)
+- [HUMAN ORIGINS ATLAS — Global Research Framework and Evidence Protocol (2 January 2027)](HUMAN_ORIGINS_ATLAS_GLOBAL_RESEARCH_FRAMEWORK_2027-01-02.md)
 - [Research Competency and Expert Profile Register](RESEARCH_COMPETENCY_EXPERT_REGISTER.md)
 - [Pilot Scoping Cards — 2027](PILOT_SCOPING_CARDS_2027.md)
 - [Verified Source Register — 2026](VERIFIED_SOURCE_REGISTER_2026.md)

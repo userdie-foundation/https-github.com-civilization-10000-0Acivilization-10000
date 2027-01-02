@@ -3,7 +3,7 @@
 **Document ID:** C10K-PROGRAMME-2027-001  
 
 **Initiative:** CIVILIZATION 10,000  
-**Version:** 0.5 — global evidence coverage and cross-domain translation matrix  
+**Version:** 0.6 — HUMAN ORIGINS ATLAS framework and evidence protocol  
 **Status:** Planning proposal; no project is represented as approved, funded, staffed or active.  
 **Planning period:** January–December 2027  
 **Scope authority:** `C10K-GOV-SCOPE-ALIGNMENT-001` (proposed alignment framework)
@@ -214,3 +214,14 @@ The new document `C10K_GLOBAL_EVIDENCE_COVERAGE_AND_TRANSLATION_MATRIX_2027-01-0
 The matrix adds a reproducibility statement and preserves its status as a targeted desk-research synthesis. It is not a systematic review, global census, scientific consensus or approved study. The regional literature remains incomplete, and the next step is multilingual source expansion, primary-paper verification, counter-evidence extraction and independent methodological challenge.
 
 This update advances proposed WP1/WP3 scoping only. It does not approve, fund, staff or activate C10K-R02, R03 or R05.
+
+
+## 15. HUMAN ORIGINS ATLAS framework (2 January 2027)
+
+The document `HUMAN_ORIGINS_ATLAS_GLOBAL_RESEARCH_FRAMEWORK_2027-01-02.md` establishes a proposed source-anchored research architecture for candidate C10K-R02.
+
+It defines six evidence streams (fossil/palaeoanthropology, archaeology/material culture, ancient and modern genomics, palaeoenvironment, linguistic/cultural history, comparative biology/cognition); seven broad temporal windows; a first region-by-region evidence baseline; competing models and discriminating evidence; a sampling/preservation/inference bias register; an Atlas record schema; reproducible search requirements; and ethical/data-governance safeguards.
+
+The framework explicitly separates species origins from hominin lineage history, anatomical traits from behavioural complexity, genetic ancestry from cultural/linguistic identity, and model-based inference from direct observation. It requires community consultation and CARE-aligned Indigenous data governance where relevant.
+
+This is a desk-research framework and selected-source baseline, not a systematic review, comprehensive atlas, approved field study or institutional partnership. It does not authorize sampling, participant recruitment, data acquisition or external representation. Next work is source-by-source verification of African and Southwest Asian fossil/archaeological sequences and a site/time coverage matrix.
