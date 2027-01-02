@@ -3,7 +3,7 @@
 **Document ID:** C10K-PROGRAMME-2027-001  
 
 **Initiative:** CIVILIZATION 10,000  
-**Version:** 0.2 — scope-aligned proposed programme  
+**Version:** 0.3 — source-mapped proposed programme  
 **Status:** Planning proposal; no project is represented as approved, funded, staffed or active.  
 **Planning period:** January–December 2027  
 **Scope authority:** `C10K-GOV-SCOPE-ALIGNMENT-001` (proposed alignment framework)
@@ -141,7 +141,7 @@ Decision gates:
 
 Do not initiate or expand work whose primary purpose is routine commodity intelligence, food-price tracking, supplier screening, commercial procurement, import/export analysis or agricultural-market coverage. Such work is outside CIVILIZATION 10,000 unless a distinct, evidence-based question is justified within extreme-catastrophe life preservation or broader civilizational resilience.
 
-Existing P05 food/commodity case files are retained as legacy repository records. Their presence does not make them approved core work. The historical P05 label is ambiguous across repository materials; new work must use the C10K-Rxx identifiers above and clearly state its domain.
+Existing P05 food/commodity case files are retained as legacy repository records. Their presence does not make them approved core work. The historical P05 label is ambiguous across repository materials; new work must use the C10K-Rxx identifiers above and clearly state their domain.
 
 ## 9. Success measures
 
@@ -153,10 +153,31 @@ The programme depends on documented governance, qualified contributors, sustaina
 
 ## 11. Current desk-research method artifacts (2 January 2027)
 
-The following documents have been prepared on a research branch as proposed methods and evidence-scoping outputs; they are not evidence of an approved, funded or staffed study:
+The following documents have been prepared as proposed methods and evidence-scoping outputs; they are not evidence of an approved, funded or staffed study:
 
 - `D3_PRIMARY_THEORY_PREDICTION_REGISTER_2027-01-02.md` — theory-level predictions, candidate discriminators, falsification conditions and an evidence-status vocabulary.
 - `D3_AI_CONSCIOUSNESS_INDICATOR_AUDIT_2027-01-02.md` — theory-derived AI indicator families, anti-gaming controls, system-boundary sensitivity and confidence-update safeguards.
 - `C10K_DEEP_TIME_CIVILIZATION_SCENARIO_METHOD_2027-01-02.md` — a four-horizon scenario method connecting D1–D7 while separating established facts, mechanisms, hypotheses, assumptions and speculation.
 
 These artifacts operationalize candidate C10K-R03 and WP2/WP3. They require source-level extraction, independent methodological challenge and governance review before any formal study status is assigned.
+
+## 12. International landscape expansion and source-level priorities (2 January 2027)
+
+A targeted public-source expansion has been added in `EXPANDED_INTERNATIONAL_RESEARCH_LANDSCAPE_SOURCE_MAP_2027-01-02.md`. It extends WP1 beyond the initial AI-governance emphasis and identifies institutional and publication anchors for:
+
+- **D1:** human origins, ancient DNA, population history and interdisciplinary palaeoanthropology;
+- **D3:** consciousness measurement, covert indicators, clinical and computational methods;
+- **D4:** NASA and ESA space biology, human physiology and deep-space constraints;
+- **D5:** complex societies, institutional emergence and co-evolution of behaviour and institutions;
+- **D6:** genome-editing research stages, human enhancement boundaries and governance.
+
+The map explicitly distinguishes institutional self-description from peer-reviewed publication evidence and C10K interpretation. It is a targeted scan, not a systematic review or comprehensive global inventory. Its current geographic coverage is incomplete and must be corrected through multilingual and region-balanced searches.
+
+**Next WP1/WP3 sequence:**
+1. Build source-level extraction matrices for C10K-R02, R03 and R05.
+2. Add counter-evidence, methods, sample or research object, limitations and evidence type for every material claim.
+3. Expand institutional discovery across Asia, Africa, Latin America, the Middle East and Oceania.
+4. Create a separate comparative governance matrix for D6, keeping policy evidence distinct from efficacy evidence.
+5. Preserve candidate and desk-research status until formal approval, capacity and independent review are documented.
+
+This update changes the proposed programme's evidence-scoping detail only. It does not approve, fund, staff or activate any candidate study.
